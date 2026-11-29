@@ -1,5 +1,5 @@
 {
-"checked": "28 Nov 2026, 19:36",
+"checked": "29 Nov 2026, 19:35",
 "nodes": [
 {
 "id": "goal_profile",
@@ -392,7 +392,7 @@
 "id": "socialanalyst",
 "label": "Social Analyst",
 "team": "career",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Measures what actually drives Gary's LinkedIn results (format, day, topic, length, links) and picks the one thing to test on the next post.",
 "alone": false
@@ -671,7 +671,7 @@
 "id": "followup",
 "label": "Did-It-Work Desk",
 "team": "over",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Goes back to every trading change Gary approved and compares the trades before and after it.",
 "alone": false
@@ -1372,7 +1372,7 @@
 "from": "followup",
 "to": "goalsup",
 "what": "did each change help?",
-"ok": false
+"ok": true
 },
 {
 "from": "researcher",
@@ -1492,19 +1492,19 @@
 "from": "socialanalyst",
 "to": "socialwriter",
 "what": "what drives results, the next experiment",
-"ok": false
+"ok": true
 },
 {
 "from": "socialanalyst",
 "to": "socialcoach",
 "what": "what drives results",
-"ok": false
+"ok": true
 },
 {
 "from": "followup",
 "to": "coach",
 "what": "did approved changes help",
-"ok": false
+"ok": true
 },
 {
 "from": "teamperf",
