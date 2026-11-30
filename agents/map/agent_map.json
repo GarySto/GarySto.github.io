@@ -1,5 +1,5 @@
 {
-"checked": "29 Nov 2026, 19:35",
+"checked": "30 Nov 2026, 19:36",
 "nodes": [
 {
 "id": "goal_profile",
@@ -626,7 +626,7 @@
 "id": "goalsup",
 "label": "Goal Supervisors",
 "team": "over",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "One for the website and one for trading. Every day they aim the teams at Gary's goals and break loops; every week they step back and think.",
 "alone": false
@@ -638,7 +638,7 @@
 "ok": true,
 "private": false,
 "desc": "A separate worker that checks every Goal Supervisor move against the evidence before it happens, so nobody marks their own homework.",
-"alone": true
+"alone": false
 },
 {
 "id": "outcomes",
@@ -1306,31 +1306,31 @@
 "from": "goalsup",
 "to": "indaud",
 "what": "every move, checked by someone else",
-"ok": false
+"ok": true
 },
 {
 "from": "goalsup",
 "to": "upgrader",
 "what": "which pages to improve first",
-"ok": false
+"ok": true
 },
 {
 "from": "goalsup",
 "to": "engine",
 "what": "goal topics first",
-"ok": false
+"ok": true
 },
 {
 "from": "goalsup",
 "to": "dashboard_w",
 "what": "",
-"ok": false
+"ok": true
 },
 {
 "from": "goalsup",
 "to": "ideatester",
 "what": "ideas to test (no money)",
-"ok": false
+"ok": true
 },
 {
 "from": "ideatester",
@@ -1516,7 +1516,7 @@
 "from": "goalsup",
 "to": "coach",
 "what": "the Supervisors' moves and verdicts",
-"ok": false
+"ok": true
 },
 {
 "from": "coach",
