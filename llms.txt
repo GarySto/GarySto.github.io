@@ -38,6 +38,10 @@ Certifications: Microsoft Certified: AI Business Professional (AB-730), Microsof
 
 ## Recent articles
 
+- [AI and Accessibility: What Low Vision Users Still Face](https://garystow.co.uk/articles/ai-and-accessibility-what-low-vision-users-still-face/):
+  AI and accessibility from someone with diabetic retinopathy. What AI
+  tools for low vision still get wrong, and what actually helps on a
+  bad eye day.
 - [What Non-Technical Staff Should Learn First About AI](https://garystow.co.uk/articles/what-non-technical-staff-should-learn-first-about-ai/):
   the three things I'd teach anyone who isn't technical before they
   touch an AI tool, what I think people are really afraid of, and how
