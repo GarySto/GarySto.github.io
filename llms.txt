@@ -38,6 +38,10 @@ Certifications: Microsoft Certified: AI Business Professional (AB-730), Microsof
 
 ## Recent articles
 
+- [AI and Accessibility: What Low Vision Users Still Face](https://garystow.co.uk/articles/ai-and-accessibility-what-low-vision-users-still-face/):
+  AI and accessibility from someone with diabetic retinopathy. What AI
+  tools for low vision still get wrong, the Windows shortcuts that help,
+  and what actually works on a bad eye day.
 - [AB-730 Study Guide for the AI Business Professional Exam](https://garystow.co.uk/articles/ab-730-study-guide-for-the-ai-business-professional-exam/):
   how I passed the AB-730 AI Business Professional exam, the free
   resources I used, and what I'd do again if I were starting today.
