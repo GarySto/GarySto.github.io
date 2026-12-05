@@ -1,5 +1,5 @@
 {
-"checked": "4 Dec 2026, 19:36",
+"checked": "5 Dec 2026, 19:36",
 "nodes": [
 {
 "id": "goal_profile",
@@ -95,7 +95,7 @@
 "id": "editor",
 "label": "Editor (Gemini)",
 "team": "web",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "An independent marker from a different AI company. Every week it marks every live article out of 100, from the point of view of a reader deciding whether to link to it, use it or come back to it. 80 is the pass mark.",
 "alone": false
@@ -353,6 +353,33 @@
 "alone": false
 },
 {
+"id": "xpbuild",
+"label": "XP Island repo (main)",
+"team": "web",
+"ok": true,
+"private": false,
+"desc": "One of the newest agents on the team. Its public description is still being written.",
+"alone": false
+},
+{
+"id": "xpdomain",
+"label": "xpisland.co.uk redirect",
+"team": "web",
+"ok": true,
+"private": false,
+"desc": "One of the newest agents on the team. Its public description is still being written.",
+"alone": false
+},
+{
+"id": "xpisland",
+"label": "xpisland.com (live)",
+"team": "web",
+"ok": true,
+"private": false,
+"desc": "One of the newest agents on the team. Its public description is still being written.",
+"alone": false
+},
+{
 "id": "observatory",
 "label": "Observatory",
 "team": "career",
@@ -599,10 +626,10 @@
 "id": "taskhealth_t",
 "label": "Task Health Watchdog",
 "team": "trade",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Checks every scheduled task across the whole system and explains any failure.",
-"alone": true
+"alone": false
 },
 {
 "id": "scorecard",
@@ -850,7 +877,7 @@
 "from": "editor",
 "to": "upgrader",
 "what": "the weakest pages and what to fix",
-"ok": true
+"ok": false
 },
 {
 "from": "upgrader",
@@ -1039,6 +1066,30 @@
 "ok": true
 },
 {
+"from": "xpbuild",
+"to": "xpisland",
+"what": "games pages (Cloudflare Pages deploys main)",
+"ok": true
+},
+{
+"from": "xpdomain",
+"to": "xpisland",
+"what": ".co.uk visitors",
+"ok": true
+},
+{
+"from": "site",
+"to": "xpisland",
+"what": "old /kids-games/ visitors",
+"ok": true
+},
+{
+"from": "reposync",
+"to": "xpbuild",
+"what": "XP Island repo kept in step",
+"ok": true
+},
+{
 "from": "site",
 "to": "syndication",
 "what": "cross-posts",
@@ -1150,7 +1201,7 @@
 "from": "taskhealth_t",
 "to": "supervisor_t",
 "what": "task results",
-"ok": false
+"ok": true
 },
 {
 "from": "coverage",
