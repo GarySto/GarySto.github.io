@@ -26,9 +26,9 @@
     ]],
     ["Free to use", null, [
       ["/guides/how-to-use-ai-to-find-jobs-that-fit-you/", "AI Job Finder", "Free prompts to find roles that fit you"],
-      ["/kids-games/", "Kids Games", "Free, ad-free learning games"],
-      ["/kids-games/spelling-lists/", "Spelling lists", "Year 1 to Year 6"],
-      ["/kids-games/for-teachers/", "For teachers and parents", "How to use the games"]
+      ["https://xpisland.com/", "XP Island", "Free, ad-free learning games"],
+      ["https://xpisland.com/spelling-lists/", "Spelling lists", "Year 1 to Year 6"],
+      ["https://xpisland.com/for-teachers/", "For teachers and parents", "How to use the games"]
     ]],
     ["Work with me", null, [
       ["/consulting/", "Consulting", "AI consulting for performance marketing teams"],

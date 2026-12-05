@@ -5,6 +5,10 @@ It copies the games, strips Gary's analytics and site-only links, and adds the R
 Re-run it whenever the games change, then commit and push in the kids-games folder.
 """
 import re, shutil, sys
+
+# RETIRED 5 Dec 2026: /kids-games/ now only holds pages that send people to XP Island, and Gary wants the
+# public kids-games repo kept as a small teaser. Re-running this would copy the redirect pages into it.
+sys.exit("RETIRED 5 Dec 2026: the games live in the private XP Island repo now. The public kids-games repo is a teaser; edit it by hand.")
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent
