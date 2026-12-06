@@ -38,6 +38,9 @@ Certifications: Microsoft Certified: AI Business Professional (AB-730), Microsof
 
 ## Recent articles
 
+- [AB-731 study guide and how I passed it](https://garystow.co.uk/articles/ab-731-study-guide-and-how-i-passed-it/):
+  my AB-731 study guide for the AI Transformation Leader exam. What it
+  covers, how I prepared on weekday evenings, and what I'd do again.
 - [AI and Accessibility: What Low Vision Users Still Face](https://garystow.co.uk/articles/ai-and-accessibility-what-low-vision-users-still-face/):
   AI and accessibility from someone with diabetic retinopathy. What AI
   tools for low vision still get wrong, the Windows shortcuts that help,
