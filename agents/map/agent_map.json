@@ -1,5 +1,5 @@
 {
-"checked": "5 Dec 2026, 19:36",
+"checked": "6 Dec 2026, 12:06",
 "nodes": [
 {
 "id": "goal_profile",
@@ -77,7 +77,7 @@
 "id": "writer",
 "label": "Content Writer",
 "team": "web",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Wade drafting an article from Gary's own facts, notes and feedback, kept inside a size budget so nothing gets cut off.",
 "alone": false
@@ -86,16 +86,16 @@
 "id": "truth",
 "label": "Truth check",
 "team": "web",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Reads every finished draft against its sources and blocks anything invented about Gary. One rewrite is allowed; after that the topic goes to a person.",
-"alone": false
+"alone": true
 },
 {
 "id": "editor",
 "label": "Editor (Gemini)",
 "team": "web",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "An independent marker from a different AI company. Every week it marks every live article out of 100, from the point of view of a reader deciding whether to link to it, use it or come back to it. 80 is the pass mark.",
 "alone": false
@@ -104,7 +104,7 @@
 "id": "upgrader",
 "label": "Content Upgrader",
 "team": "web",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Claude rewriting the weakest live articles from Gary's own facts until the Editor marks them 80 or more. Gary approves each one before the live page changes, and anything only Gary can add becomes a short weekly question.",
 "alone": false
@@ -185,10 +185,10 @@
 "id": "explained_q",
 "label": "Explained Simply queue",
 "team": "web",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "The list of plain-English explainer pages waiting to be written, each with its sourced facts.",
-"alone": false
+"alone": true
 },
 {
 "id": "guide_q",
@@ -221,10 +221,10 @@
 "id": "seofix",
 "label": "SEO Auto-Fixer",
 "team": "web",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Fixes basic SEO by itself with no approval needed: page titles, descriptions, image alt text and related links.",
-"alone": false
+"alone": true
 },
 {
 "id": "strategist",
@@ -491,10 +491,10 @@
 "id": "notrade",
 "label": "No-Trade Watchdog",
 "team": "trade",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Tells a strategy that is quiet on purpose apart from one that is broken.",
-"alone": false
+"alone": true
 },
 {
 "id": "perf",
@@ -527,10 +527,10 @@
 "id": "coverage",
 "label": "Data Coverage",
 "team": "trade",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Checks every price-data feed is still updating and fills any gaps in the history.",
-"alone": false
+"alone": true
 },
 {
 "id": "reddit",
@@ -545,10 +545,10 @@
 "id": "lab",
 "label": "Research Lab",
 "team": "trade",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Runs strategy experiments every week. Anything it finds goes to Gary as a proposal, never straight into the trading code.",
-"alone": false
+"alone": true
 },
 {
 "id": "ignore",
@@ -626,10 +626,10 @@
 "id": "taskhealth_t",
 "label": "Task Health Watchdog",
 "team": "trade",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Checks every scheduled task across the whole system and explains any failure.",
-"alone": false
+"alone": true
 },
 {
 "id": "scorecard",
@@ -865,7 +865,7 @@
 "from": "writer",
 "to": "truth",
 "what": "every finished draft",
-"ok": true
+"ok": false
 },
 {
 "from": "site",
@@ -877,25 +877,25 @@
 "from": "editor",
 "to": "upgrader",
 "what": "the weakest pages and what to fix",
-"ok": false
+"ok": true
 },
 {
 "from": "upgrader",
 "to": "truth",
 "what": "every rewrite",
-"ok": true
+"ok": false
 },
 {
 "from": "upgrader",
 "to": "editor",
 "what": "rewrites to re-mark (80 to pass)",
-"ok": true
+"ok": false
 },
 {
 "from": "truth",
 "to": "dashboard_w",
 "what": "",
-"ok": true
+"ok": false
 },
 {
 "from": "gary",
@@ -907,13 +907,13 @@
 "from": "gary",
 "to": "explained_q",
 "what": "approved explainers",
-"ok": true
+"ok": false
 },
 {
 "from": "explained_q",
 "to": "site",
 "what": "explainer pages",
-"ok": true
+"ok": false
 },
 {
 "from": "gary",
@@ -1033,7 +1033,7 @@
 "from": "seofix",
 "to": "site",
 "what": "titles, meta, alt text",
-"ok": true
+"ok": false
 },
 {
 "from": "strategist",
@@ -1189,7 +1189,7 @@
 "from": "notrade",
 "to": "supervisor_t",
 "what": "quiet models",
-"ok": true
+"ok": false
 },
 {
 "from": "perf",
@@ -1201,13 +1201,13 @@
 "from": "taskhealth_t",
 "to": "supervisor_t",
 "what": "task results",
-"ok": true
+"ok": false
 },
 {
 "from": "coverage",
 "to": "supervisor_t",
 "what": "data gaps",
-"ok": true
+"ok": false
 },
 {
 "from": "premarket",
@@ -1279,7 +1279,7 @@
 "from": "lab",
 "to": "scorecard",
 "what": "strategy tests",
-"ok": true
+"ok": false
 },
 {
 "from": "ignore",
@@ -1405,7 +1405,7 @@
 "from": "lab",
 "to": "goalsup",
 "what": "strategy tests",
-"ok": true
+"ok": false
 },
 {
 "from": "premarket",
@@ -1453,7 +1453,7 @@
 "from": "upgrader",
 "to": "questions",
 "what": "'did you do this?'",
-"ok": true
+"ok": false
 },
 {
 "from": "auditor",
@@ -1495,7 +1495,7 @@
 "from": "writer",
 "to": "socialcoach",
 "what": "new website articles to re-tell for LinkedIn",
-"ok": true
+"ok": false
 },
 {
 "from": "socialcoach",
