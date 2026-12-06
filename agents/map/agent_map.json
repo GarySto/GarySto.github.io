@@ -1,5 +1,5 @@
 {
-"checked": "6 Dec 2026, 12:06",
+"checked": "6 Dec 2026, 19:36",
 "nodes": [
 {
 "id": "goal_profile",
@@ -95,7 +95,7 @@
 "id": "editor",
 "label": "Editor (Gemini)",
 "team": "web",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "An independent marker from a different AI company. Every week it marks every live article out of 100, from the point of view of a reader deciding whether to link to it, use it or come back to it. 80 is the pass mark.",
 "alone": false
@@ -221,10 +221,10 @@
 "id": "seofix",
 "label": "SEO Auto-Fixer",
 "team": "web",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Fixes basic SEO by itself with no approval needed: page titles, descriptions, image alt text and related links.",
-"alone": true
+"alone": false
 },
 {
 "id": "strategist",
@@ -527,10 +527,10 @@
 "id": "coverage",
 "label": "Data Coverage",
 "team": "trade",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Checks every price-data feed is still updating and fills any gaps in the history.",
-"alone": true
+"alone": false
 },
 {
 "id": "reddit",
@@ -545,10 +545,10 @@
 "id": "lab",
 "label": "Research Lab",
 "team": "trade",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Runs strategy experiments every week. Anything it finds goes to Gary as a proposal, never straight into the trading code.",
-"alone": true
+"alone": false
 },
 {
 "id": "ignore",
@@ -877,7 +877,7 @@
 "from": "editor",
 "to": "upgrader",
 "what": "the weakest pages and what to fix",
-"ok": true
+"ok": false
 },
 {
 "from": "upgrader",
@@ -1033,7 +1033,7 @@
 "from": "seofix",
 "to": "site",
 "what": "titles, meta, alt text",
-"ok": false
+"ok": true
 },
 {
 "from": "strategist",
@@ -1207,7 +1207,7 @@
 "from": "coverage",
 "to": "supervisor_t",
 "what": "data gaps",
-"ok": false
+"ok": true
 },
 {
 "from": "premarket",
@@ -1279,7 +1279,7 @@
 "from": "lab",
 "to": "scorecard",
 "what": "strategy tests",
-"ok": false
+"ok": true
 },
 {
 "from": "ignore",
@@ -1405,7 +1405,7 @@
 "from": "lab",
 "to": "goalsup",
 "what": "strategy tests",
-"ok": false
+"ok": true
 },
 {
 "from": "premarket",
