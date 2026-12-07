@@ -1,5 +1,5 @@
 {
-"checked": "6 Dec 2026, 19:36",
+"checked": "7 Dec 2026, 19:36",
 "nodes": [
 {
 "id": "goal_profile",
@@ -95,7 +95,7 @@
 "id": "editor",
 "label": "Editor (Gemini)",
 "team": "web",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "An independent marker from a different AI company. Every week it marks every live article out of 100, from the point of view of a reader deciding whether to link to it, use it or come back to it. 80 is the pass mark.",
 "alone": false
@@ -185,10 +185,10 @@
 "id": "explained_q",
 "label": "Explained Simply queue",
 "team": "web",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "The list of plain-English explainer pages waiting to be written, each with its sourced facts.",
-"alone": true
+"alone": false
 },
 {
 "id": "guide_q",
@@ -410,7 +410,7 @@
 "id": "socialcoach",
 "label": "Social Coach",
 "team": "career",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Every Sunday turns the week's website articles, industry news and Gary's own notes into ideas for LinkedIn, and passes LinkedIn wins back to the website team.",
 "alone": false
@@ -491,10 +491,10 @@
 "id": "notrade",
 "label": "No-Trade Watchdog",
 "team": "trade",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Tells a strategy that is quiet on purpose apart from one that is broken.",
-"alone": true
+"alone": false
 },
 {
 "id": "perf",
@@ -626,10 +626,10 @@
 "id": "taskhealth_t",
 "label": "Task Health Watchdog",
 "team": "trade",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Checks every scheduled task across the whole system and explains any failure.",
-"alone": true
+"alone": false
 },
 {
 "id": "scorecard",
@@ -877,7 +877,7 @@
 "from": "editor",
 "to": "upgrader",
 "what": "the weakest pages and what to fix",
-"ok": false
+"ok": true
 },
 {
 "from": "upgrader",
@@ -907,13 +907,13 @@
 "from": "gary",
 "to": "explained_q",
 "what": "approved explainers",
-"ok": false
+"ok": true
 },
 {
 "from": "explained_q",
 "to": "site",
 "what": "explainer pages",
-"ok": false
+"ok": true
 },
 {
 "from": "gary",
@@ -1189,7 +1189,7 @@
 "from": "notrade",
 "to": "supervisor_t",
 "what": "quiet models",
-"ok": false
+"ok": true
 },
 {
 "from": "perf",
@@ -1201,7 +1201,7 @@
 "from": "taskhealth_t",
 "to": "supervisor_t",
 "what": "task results",
-"ok": false
+"ok": true
 },
 {
 "from": "coverage",
@@ -1501,19 +1501,19 @@
 "from": "socialcoach",
 "to": "gary",
 "what": "weekly brief, read by the Social media project",
-"ok": true
+"ok": false
 },
 {
 "from": "socialcoach",
 "to": "goalsup",
 "what": "LinkedIn wins worth using on the website",
-"ok": true
+"ok": false
 },
 {
 "from": "socialcoach",
 "to": "socialwriter",
 "what": "the week's ideas",
-"ok": true
+"ok": false
 },
 {
 "from": "gary",
