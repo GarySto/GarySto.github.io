@@ -1,5 +1,5 @@
 {
-"checked": "12 Dec 2026, 00:06",
+"checked": "12 Dec 2026, 19:36",
 "nodes": [
 {
 "id": "goal_profile",
@@ -77,7 +77,7 @@
 "id": "writer",
 "label": "Content Writer",
 "team": "web",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Wade drafting an article from Gary's own facts, notes and feedback, kept inside a size budget so nothing gets cut off.",
 "alone": false
@@ -86,16 +86,16 @@
 "id": "truth",
 "label": "Truth check",
 "team": "web",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Reads every finished draft against its sources and blocks anything invented about Gary. One rewrite is allowed; after that the topic goes to a person.",
-"alone": true
+"alone": false
 },
 {
 "id": "editor",
 "label": "Editor (Gemini)",
 "team": "web",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "An independent marker from a different AI company. Every week it marks every live article out of 100, from the point of view of a reader deciding whether to link to it, use it or come back to it. 80 is the pass mark.",
 "alone": false
@@ -104,7 +104,7 @@
 "id": "upgrader",
 "label": "Content Upgrader",
 "team": "web",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Claude rewriting the weakest live articles from Gary's own facts until the Editor marks them 80 or more. Gary approves each one before the live page changes, and anything only Gary can add becomes a short weekly question.",
 "alone": false
@@ -158,7 +158,7 @@
 "id": "dashboard_w",
 "label": "Internal dashboard (website)",
 "team": "web",
-"ok": true,
+"ok": false,
 "private": true,
 "desc": "An internal dashboard where Gary makes the website decisions. Its details are kept private.",
 "alone": false
@@ -329,10 +329,10 @@
 "id": "syndication",
 "label": "Syndication (dev.to)",
 "team": "web",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Shares finished technical articles on dev.to with a link back to the original, one at a time.",
-"alone": true
+"alone": false
 },
 {
 "id": "reposync",
@@ -455,7 +455,7 @@
 "id": "recommender",
 "label": "Recommender",
 "team": "trade",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Turns the Analyst's confirmed findings into proposals for the Supervisor.",
 "alone": false
@@ -626,10 +626,10 @@
 "id": "taskhealth_t",
 "label": "Task Health Watchdog",
 "team": "trade",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Checks every scheduled task across the whole system and explains any failure.",
-"alone": false
+"alone": true
 },
 {
 "id": "scorecard",
@@ -865,7 +865,7 @@
 "from": "writer",
 "to": "truth",
 "what": "every finished draft",
-"ok": false
+"ok": true
 },
 {
 "from": "site",
@@ -877,25 +877,25 @@
 "from": "editor",
 "to": "upgrader",
 "what": "the weakest pages and what to fix",
-"ok": false
+"ok": true
 },
 {
 "from": "upgrader",
 "to": "truth",
 "what": "every rewrite",
-"ok": false
+"ok": true
 },
 {
 "from": "upgrader",
 "to": "editor",
 "what": "rewrites to re-mark (80 to pass)",
-"ok": false
+"ok": true
 },
 {
 "from": "truth",
 "to": "dashboard_w",
 "what": "",
-"ok": false
+"ok": true
 },
 {
 "from": "gary",
@@ -1015,7 +1015,7 @@
 "from": "dashboard_w",
 "to": "gary",
 "what": "",
-"ok": true
+"ok": false
 },
 {
 "from": "gary",
@@ -1093,7 +1093,7 @@
 "from": "site",
 "to": "syndication",
 "what": "cross-posts",
-"ok": false
+"ok": true
 },
 {
 "from": "catchup",
@@ -1123,7 +1123,7 @@
 "from": "syndication",
 "to": "goal_profile",
 "what": "reach",
-"ok": false
+"ok": true
 },
 {
 "from": "outreach",
@@ -1171,7 +1171,7 @@
 "from": "recommender",
 "to": "supervisor_t",
 "what": "proposals",
-"ok": true
+"ok": false
 },
 {
 "from": "fill",
@@ -1201,7 +1201,7 @@
 "from": "taskhealth_t",
 "to": "supervisor_t",
 "what": "task results",
-"ok": true
+"ok": false
 },
 {
 "from": "coverage",
@@ -1453,7 +1453,7 @@
 "from": "upgrader",
 "to": "questions",
 "what": "'did you do this?'",
-"ok": false
+"ok": true
 },
 {
 "from": "auditor",
@@ -1495,7 +1495,7 @@
 "from": "writer",
 "to": "socialcoach",
 "what": "new website articles to re-tell for LinkedIn",
-"ok": false
+"ok": true
 },
 {
 "from": "socialcoach",
