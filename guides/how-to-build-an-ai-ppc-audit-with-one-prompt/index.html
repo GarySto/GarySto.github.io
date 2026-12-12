@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Build an AI PPC Audit With One Prompt — Gary Stow</title>
+<meta name="description" content="A step-by-step guide to an AI PPC audit using Google Ads exports and one reusable prompt. You&#x27;ll finish with a draft audit and an action plan.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://garystow.co.uk/guides/how-to-build-an-ai-ppc-audit-with-one-prompt/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Build an AI PPC Audit With One Prompt">
+<meta property="og:description" content="A step-by-step guide to an AI PPC audit using Google Ads exports and one reusable prompt. You&#x27;ll finish with a draft audit and an action plan.">
+<meta property="og:url" content="https://garystow.co.uk/guides/how-to-build-an-ai-ppc-audit-with-one-prompt/">
+<meta property="og:image" content="https://garystow.co.uk/guides/how-to-build-an-ai-ppc-audit-with-one-prompt/how-to-build-an-ai-ppc-audit-with-one-prompt.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Build an AI PPC Audit With One Prompt",
+  "author": {"@type": "Person", "name": "Gary Stow", "url": "https://garystow.co.uk/"},
+  "datePublished": "2026-12-12",
+  "url": "https://garystow.co.uk/guides/how-to-build-an-ai-ppc-audit-with-one-prompt/"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/site.css?v=8096f9d0">
+<script src="/assets/consent.js?v=20261024"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5S939E9N5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5S939E9N5T');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "y7l6l2ea33");
+</script>
+<script>(function(w,d,t,u,o){w[u]=w[u]||[],o.ts=(new Date).getTime();var n=d.createElement(t); n.src="https://bat.bing.net/bat.js?ti="+o.ti+("uetq"!=u?"&q="+u:""),n.async=1, n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&"loaded"!==s&&"complete"!==s||( o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad"),n.onload=n.onreadystatechange=null)}; var i=d.getElementsByTagName(t)[0];i.parentNode.insertBefore(n,i); })(window,document,"script","uetq",{ti:"73014612", enableAutoSpaTracking: true});</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Build an AI PPC Audit With One Prompt",
+  "description": "A step-by-step guide to an AI PPC audit using Google Ads exports and one reusable prompt. You'll finish with a draft audit and an action plan.",
+  "url": "https://garystow.co.uk/guides/how-to-build-an-ai-ppc-audit-with-one-prompt/",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Step 1. Write down the goal and the constraints first",
+      "text": "Before you open Google Ads, open a blank document and write three lines. The account's goal (for example a target CPA or a lead volume), the constraints (time, budget, people, knowledge, legal) and the date range you're auditing. This is what the AI will measure everything against, and it's the part people skip. If you skip it, the AI has to guess what \"good\" looks like."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 2. Export the campaign and ad group data",
+      "text": "In Google Ads, click the Campaigns icon in the left menu, then set your date range using the date picker in the top right. The Campaigns and Ad groups views cover the last 30 days by default, so change that if you want a longer window. Click the Download button above the table and choose .csv from the list of file types. Google shows a \"Preparing report\" notice and then a \"Downloading report\" notice. Repeat on the Ad groups page. Google's own guide to downloading reports in Google Ads covers the"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 3. Export the keywords and the search terms",
+      "text": "Go to Keywords in the left menu and download the table the same way. Then open the search terms report. Click Campaigns in the left panel, open the Insights and reports sub-menu and choose Search terms. It has its own Download button. The Keyword column is hidden by default. To show it, click the columns icon, then Attributes, then Keyword, then Apply. Google explains this in its page on the search terms report. One thing to know is that low-volume terms are left out for privacy reasons, so the "
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 4. Export negative keywords and the change history",
+      "text": "Open Keywords, then the Negative keywords tab, and download it. Negatives live at ad group, campaign and shared list level, so check each place and export what you find. Some negative keyword lists can be absolutely massive."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 5. Clean the files before you upload",
+      "text": "Open each export in your spreadsheet tool. Keep the headers in the first row, one record per row, and no blank rows or extra tables that split the data. Google exports often have a title line and a totals row, so delete those. Save each file as .csv with a plain name such as keywords.csv or search-terms.csv."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 6. Paste the one prompt",
+      "text": "Open Claude, click the + button in the lower left of the message box and add your files. CSV files work as they are. Excel (.xlsx) files need code execution and file creation switched on in your settings, which is why I save everything as CSV. Uploads have limits, which Anthropic lists in its upload help page. If you hit a limit, upload in groups, for example keywords with negatives and search terms first, then campaigns and ad groups. Then paste this prompt, filling in the square brackets. It f"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 7. Check the findings yourself",
+      "text": "This is the step that makes the audit trustworthy. Ask the AI to review its own work with \"Act as an independent auditor. Which findings above are unsupported by the files, and where might you have rounded or mixed up numbers?\" Then do your own checks. Open the spreadsheet, filter to the rows it cited and confirm the figures with a calculator or a pivot table. AI can round, confuse or invent, so check its numbers and assumptions before you rely on the analysis. For a cross-check, look at Google'"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 8. Turn it into a reusable template",
+      "text": "Copy your prompt into a document called \"PPC audit prompt\". Next time, change only the square brackets and the file list. If the chat gets long, start a fresh one and paste in a short handover note with the goal, constraints and the findings so far."
+    }
+  ]
+}
+</script>
+<style>
+/* 8 Oct 2026: code in step-by-step articles - large, high contrast, never wider than the page */
+.article-body pre.code-block { background: #1d1a16; color: #f5f2eb; padding: 1.1rem 1.25rem; margin: 1.25rem 0 1.75rem; overflow-x: auto; max-width: 100%; border-radius: 4px; font-size: 0.95rem; line-height: 1.55; }
+.article-body pre.code-block code { font-family: var(--mono, monospace); background: none; padding: 0; color: inherit; white-space: pre; }
+.article-body code { font-family: var(--mono, monospace); background: #ece6da; padding: 0.1em 0.35em; border-radius: 3px; font-size: 0.92em; }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="/" class="logo">Gary Stow</a>
+  <script src="/assets/nav.js?v=f9a349e0"></script>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <nav id="site-nav" aria-label="Main">
+    <a href="/work/">Work</a>
+    <a href="/village/" class="nav-sub">The Village</a>
+    <a href="/agents/" class="nav-sub">AI teams and agents</a>
+    <a href="/lab/" class="nav-sub">Trading Research Lab</a>
+    <a href="/articles/">Articles</a>
+    <a href="/news/" class="nav-sub">News roundup</a>
+    <a href="/guides/" class="active">Guides</a>
+    <a href="/consulting/">Consulting</a>
+    <a href="/training/" class="nav-sub">Training</a>
+    <a href="/speaking/">Speaking</a>
+    <a href="/#about">About</a>
+    <a href="/contact/">Contact</a>
+    <a href="/guides/how-to-use-ai-to-find-jobs-that-fit-you/" class="nav-cta">Free AI Job Finder &#8594;</a>
+  </nav>
+</header>
+
+<div class="page-hero">
+  <a href="/guides/" class="article-back">← All guides</a>
+  <div class="hero-label">Guide</div>
+  <h1>How to Build an AI PPC Audit With One Prompt</h1>
+  <div class="article-meta">Guide · Last reviewed December 2026 · Gary Stow, performance marketing and AI</div>
+  <p class="article-disclosure" style="font-size:0.85rem;color:var(--muted);margin-top:0.6rem;font-style:italic">Written by Gary Stow with help from AI tools. Every fact is checked and every article is approved by Gary before it goes live.</p>
+</div>
+
+<section>
+  <img src="/guides/how-to-build-an-ai-ppc-audit-with-one-prompt/how-to-build-an-ai-ppc-audit-with-one-prompt.webp" width="1200" height="686" fetchpriority="high" decoding="async" alt="A lone person stands beside an enormous open book whose pages unfurl into a complex maze of interlocking gears and cogs" class="article-hero-img">
+  <div class="article-body">
+
+    <p>An AI PPC audit sounds like it needs a complicated setup. It doesn't. You need a handful of exports from your Google Ads account, one well-structured prompt and the habit of checking what comes back. I've written about the thinking behind this in <a href="/articles/ai-prompt-framework-for-a-ppc-audit">my prompt framework for a PPC audit</a>. This guide is the practical version. It shows exactly where to click, what to paste and how to tell whether it's working.</p>
+
+    <h3>Who this guide is for</h3>
+
+    <p>This is for PPC managers, in-house marketers and small business owners who run a Google Ads account and want a structured second opinion without spending a day in spreadsheets. You don't need to code. By the end you'll have a reusable audit prompt, a set of clean exports and a first-draft audit with a prioritised action plan that you've checked against the account yourself.</p>
+
+    <p>It's written for Google Ads. If you run other platforms, the method is the same but the menus differ, so I won't guess at them here.</p>
+
+    <h3>What you'll need</h3>
+
+    <ul>
+      <li><strong>Google Ads access.</strong> Standard or read-only access is enough, because you're only exporting data.</li>
+      <li><strong>An AI assistant that accepts file uploads.</strong> I use <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude" target="_blank" rel="noopener">Claude</a> for this, because it reads CSV files directly. Any assistant that can read a spreadsheet will do. Check its current limits before you upload a big export.</li>
+      <li><strong>A spreadsheet tool.</strong> Any spreadsheet program will do, for a quick tidy of the exports.</li>
+      <li><strong>Time.</strong> Set aside time for exporting the files, running the prompt and checking the findings.</li>
+      <li><strong>Cost.</strong> Nothing beyond your existing subscriptions if you already pay for an AI assistant. Google Ads exports are free.</li>
+    </ul>
+
+    <h3>Step 1. Write down the goal and the constraints first</h3>
+
+    <p>Before you open Google Ads, open a blank document and write three lines. The account's goal (for example a target CPA or a lead volume), the constraints (time, budget, people, knowledge, legal) and the date range you're auditing. This is what the AI will measure everything against, and it's the part people skip. If you skip it, the AI has to guess what "good" looks like.</p>
+
+    <p><strong>What you should see.</strong> A short note you could hand to a colleague who has never seen the account. If it takes more than a few lines, you're probably mixing goals, so pick the main one.</p>
+
+    <h3>Step 2. Export the campaign and ad group data</h3>
+
+    <p>In Google Ads, click the <strong>Campaigns</strong> icon in the left menu, then set your date range using the date picker in the top right. The Campaigns and Ad groups views cover the last 30 days by default, so change that if you want a longer window. Click the <strong>Download</strong> button above the table and choose <strong>.csv</strong> from the list of file types. Google shows a "Preparing report" notice and then a "Downloading report" notice. Repeat on the <strong>Ad groups</strong> page. Google's own guide to <a href="https://support.google.com/google-ads/answer/2404036?hl=en" target="_blank" rel="noopener">downloading reports in Google Ads</a> covers the options, including <strong>More options</strong> for segments.</p>
+
+    <p><strong>What you should see.</strong> Two files in your Downloads folder, with a header row and one row per campaign or ad group. If the file opens as a single messy column in your spreadsheet tool, re-export it as .csv rather than .xlsx.</p>
+
+    <h3>Step 3. Export the keywords and the search terms</h3>
+
+    <p>Go to <strong>Keywords</strong> in the left menu and download the table the same way. Then open the search terms report. Click <strong>Campaigns</strong> in the left panel, open the <strong>Insights and reports</strong> sub-menu and choose <strong>Search terms</strong>. It has its own <strong>Download</strong> button. The Keyword column is hidden by default. To show it, click the <strong>columns icon</strong>, then <strong>Attributes</strong>, then <strong>Keyword</strong>, then <strong>Apply</strong>. Google explains this in its page on the <a href="https://support.google.com/google-ads/answer/2472708?hl=en" target="_blank" rel="noopener">search terms report</a>. One thing to know is that low-volume terms are left out for privacy reasons, so the report won't show every query.</p>
+
+    <p><strong>What you should see.</strong> A search terms file where each row shows the query and the keyword that triggered it. Without that keyword column the AI can't spot queries matching the wrong keywords, which is one of the most useful things an audit finds.</p>
+
+    <h3>Step 4. Export negative keywords and the change history</h3>
+
+    <p>Open <strong>Keywords</strong>, then the <strong>Negative keywords</strong> tab, and download it. Negatives live at ad group, campaign and shared list level, so check each place and export what you find. Some negative keyword lists can be absolutely massive.</p>
+
+    <p>For the change history, open the <strong>Campaigns</strong> menu and choose <strong>Change history</strong>. It covers changes made by users, automated rules, the Google Ads API and Google Ads Editor. Google's <a href="https://support.google.com/google-ads/answer/2454137?hl=en" target="_blank" rel="noopener">change history guide</a> doesn't mention a download option. So copy the <strong>Change overview</strong> table into a spreadsheet or take a screenshot. The history goes back two years.</p>
+
+    <p><strong>What you should see.</strong> A negatives file and some form of change history you can paste or upload. If a list is empty at one level, that's fine. Just note it, because "no account-level negatives" is a finding in its own right.</p>
+
+    <h3>Step 5. Clean the files before you upload</h3>
+
+    <p>Open each export in your spreadsheet tool. Keep the headers in the first row, one record per row, and no blank rows or extra tables that split the data. Google exports often have a title line and a totals row, so delete those. Save each file as .csv with a plain name such as <code>keywords.csv</code> or <code>search-terms.csv</code>.</p>
+
+    <p><strong>What you should see.</strong> Each sheet starts with column headings in row one and runs unbroken to the last row of data. If you spot a stray total at the bottom, delete it, because the AI could treat it as a real row.</p>
+
+    <h3>Step 6. Paste the one prompt</h3>
+
+    <p>Open Claude, click the <strong>+</strong> button in the lower left of the message box and add your files. CSV files work as they are. Excel (.xlsx) files need <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude" target="_blank" rel="noopener">code execution and file creation</a> switched on in your settings, which is why I save everything as CSV. Uploads have limits, which Anthropic lists in its <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude" target="_blank" rel="noopener">upload help page</a>. If you hit a limit, upload in groups, for example keywords with negatives and search terms first, then campaigns and ad groups. Then paste this prompt, filling in the square brackets. It follows the same six parts I explain in <a href="/articles/prompt-engineering-for-marketers-the-six-parts-i-teach">prompt engineering for marketers</a>.</p>
+
+    <pre class="code-block"><code>ROLE
+You're an experienced Google Ads manager carrying out an audit.
+
+CONTEXT
+Account goal: [your goal and target, e.g. target CPA]
+Constraints: [time, budget, people, knowledge, legal]
+Date range of the exports: [dates]
+Files uploaded: [list each file name and what it contains]
+
+TASK
+Review each file in turn. For every section, tell me what is sticking out that might be hurting performance. Look especially for:
+- search queries matching the wrong keywords
+- negative keywords that could be blocking wanted traffic
+- brand and generic terms overlapping
+- big over-performers and under-performers against the goal
+- recent changes that line up with a change in results
+Ignore the middle of the pack. I want the extremes.
+
+CONSTRAINTS
+Only use the data in the files. If something is missing, say so rather than guessing. Cite the file and row or column for every finding. Don't recommend changes that break my stated constraints.
+
+FORMAT
+1. A short summary of the main points
+2. Findings by section, each with evidence and a priority of high, medium or low
+3. A numbered action plan in priority order
+
+LENGTH
+Keep the summary brief. Keep each finding to three sentences or fewer.</code></pre>
+
+    <p><strong>What you should see.</strong> The AI works through the files, then returns a summary, findings by section and an action plan. Each finding should name the file and rows it relied on. If the findings are vague and cite nothing, reply with "cite the exact rows for every finding" and ask again.</p>
+
+    <h3>Step 7. Check the findings yourself</h3>
+
+    <p>This is the step that makes the audit trustworthy. Ask the AI to review its own work with "Act as an independent auditor. Which findings above are unsupported by the files, and where might you have rounded or mixed up numbers?" Then do your own checks. Open the spreadsheet, filter to the rows it cited and confirm the figures with a calculator or a pivot table. AI can round, confuse or invent, so check its numbers and assumptions before you rely on the analysis. For a cross-check, look at Google's <a href="https://support.google.com/google-ads/answer/9061546?hl=en" target="_blank" rel="noopener">optimization score</a> and its recommendations. It won't match your audit, but it can tell you whether you've missed something obvious.</p>
+
+    <p><strong>What you should see.</strong> A shorter list of confirmed findings, with a few removed or corrected. That's a good sign, not a bad one.</p>
+
+    <h3>Step 8. Turn it into a reusable template</h3>
+
+    <p>Copy your prompt into a document called "PPC audit prompt". Next time, change only the square brackets and the file list. If the chat gets long, start a fresh one and paste in a short handover note with the goal, constraints and the findings so far.</p>
+
+    <h3>If it goes wrong</h3>
+
+    <ul>
+      <li><strong>"The file is too large" or an upload fails.</strong> You've probably hit a size or rate limit. Split the export by date range or campaign, or upload fewer files at once.</li>
+      <li><strong>The AI says it can't open the file.</strong> Re-save it as .csv and remove any title rows above the headers.</li>
+      <li><strong>The AI says it can't connect to Google Ads or browse the web.</strong> The data analysis tool can't make outside requests, so it can only read what you upload. Export the data and upload it.</li>
+      <li><strong>The numbers in the summary don't match your spreadsheet.</strong> Ask for the exact rows and formulas it used, then compare. If it can't show them, discard that finding.</li>
+      <li><strong>The Keyword column is missing from the search terms file.</strong> It's hidden by default. Turn it on under the columns icon, then Attributes, then Keyword, then Apply, and export again.</li>
+      <li><strong>The AI mixes up parts of your account.</strong> Name the campaign, product or vertical you mean in the prompt's context section, and state it again in your follow-up.</li>
+      <li><strong>The output ignores your format.</strong> Paste the format section again and say "follow this template exactly".</li>
+    </ul>
+
+    <h3>Stuck? Copy this prompt into an AI assistant</h3>
+
+    <pre class="code-block"><code>I'm following a guide to build an AI PPC audit with one prompt using exports from Google Ads. I'm stuck at step [number].
+What I was trying to do: [describe it]
+What happened instead: [paste the exact error message or describe the screen]
+My AI tool and plan: [e.g. Claude Pro]
+Please explain in plain English what is likely wrong and give me the smallest set of steps to fix it. Ask me a question if you need more detail. Don't assume I know technical terms.</code></pre>
+
+    <h3>Sources</h3>
+
+    <ul>
+      <li><a href="https://support.google.com/google-ads/answer/2404036?hl=en" target="_blank" rel="noopener">Download reports in Google Ads</a></li>
+      <li><a href="https://support.google.com/google-ads/answer/2472708?hl=en" target="_blank" rel="noopener">About the search terms report, Google Ads Help</a></li>
+      <li><a href="https://support.google.com/google-ads/answer/2454137?hl=en" target="_blank" rel="noopener">Change history in Google Ads</a></li>
+      <li><a href="https://support.google.com/google-ads/answer/9061546?hl=en" target="_blank" rel="noopener">About optimization score, Google Ads Help</a></li>
+      <li><a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude" target="_blank" rel="noopener">Upload files to Claude, Claude Help Center</a></li>
+      <li><a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude" target="_blank" rel="noopener">Create and edit files with Claude, Claude Help Center</a></li>
+    </ul>
+
+  </div>
+</section>
+
+<section id="contact" class="contact-band">
+  <h2>Want to talk about How to Build an AI PPC Audit With One Prompt?</h2>
+  <p>Get in touch if this is relevant to what you're working on.</p>
+  <div class="cta-row">
+    <a href="/contact/" class="btn btn-accent">Contact ↗</a>
+    <a href="/guides/" class="btn">More guides</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">Gary Stow · 2026 · Built with Python, Streamlit &amp; Claude</div>
+  <div class="footer-links">
+    <a href="/contact/">Contact</a>
+    <a href="/news/">News</a>
+    <a href="/village/">Village</a>
+    <a href="/lab/">Lab</a>
+    <a href="https://linkedin.com/in/garystow" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://github.com/GarySto" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="/privacy/">Privacy</a>
+  </div>
+</footer>
+
+</body>
+</html>
