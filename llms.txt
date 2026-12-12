@@ -38,6 +38,10 @@ Certifications: Microsoft Certified: AI Business Professional (AB-730), Microsof
 
 ## Recent articles
 
+- [My village dashboard for AI agents became a guildhall](https://garystow.co.uk/articles/my-village-dashboard-for-ai-agents-became-a-guildhall/):
+  totalWOR took my free village starter, an AI agent dashboard, and
+  turned it into a guildhall where finished tasks become floors.
+  Here's what they did and how it felt.
 - [AB-731 study guide and how I passed it](https://garystow.co.uk/articles/ab-731-study-guide-and-how-i-passed-it/):
   my AB-731 study guide for the AI Transformation Leader exam. What it
   covers, how I prepared on weekday evenings, and what I'd do again.
