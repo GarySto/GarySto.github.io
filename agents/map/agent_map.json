@@ -1,5 +1,5 @@
 {
-"checked": "11 Dec 2026, 19:36",
+"checked": "12 Dec 2026, 00:06",
 "nodes": [
 {
 "id": "goal_profile",
@@ -626,10 +626,10 @@
 "id": "taskhealth_t",
 "label": "Task Health Watchdog",
 "team": "trade",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Checks every scheduled task across the whole system and explains any failure.",
-"alone": true
+"alone": false
 },
 {
 "id": "scorecard",
@@ -1045,7 +1045,7 @@
 "from": "indexing",
 "to": "site",
 "what": "IndexNow pings",
-"ok": false
+"ok": true
 },
 {
 "from": "village",
@@ -1201,7 +1201,7 @@
 "from": "taskhealth_t",
 "to": "supervisor_t",
 "what": "task results",
-"ok": false
+"ok": true
 },
 {
 "from": "coverage",
