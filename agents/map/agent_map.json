@@ -1,5 +1,5 @@
 {
-"checked": "12 Dec 2026, 19:36",
+"checked": "13 Dec 2026, 19:36",
 "nodes": [
 {
 "id": "goal_profile",
@@ -32,10 +32,10 @@
 "id": "wade",
 "label": "Wade (local AI)",
 "team": "hub",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Gary's local AI model, running on his home PC through LM Studio. Wade drafts articles, runs the website departments and the Supervisor, and scores work for the other teams. A queue makes jobs take turns so he never overloads.",
-"alone": false
+"alone": true
 },
 {
 "id": "datapull",
@@ -68,7 +68,7 @@
 "id": "engine",
 "label": "Content Engine",
 "team": "web",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Decides what to write next, one job an hour: Gary's own requests first, then his ideas, his best LinkedIn posts, target search terms and the news.",
 "alone": false
@@ -158,7 +158,7 @@
 "id": "dashboard_w",
 "label": "Internal dashboard (website)",
 "team": "web",
-"ok": false,
+"ok": true,
 "private": true,
 "desc": "An internal dashboard where Gary makes the website decisions. Its details are kept private.",
 "alone": false
@@ -410,7 +410,7 @@
 "id": "socialcoach",
 "label": "Social Coach",
 "team": "career",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Every Sunday turns the week's website articles, industry news and Gary's own notes into ideas for LinkedIn, and passes LinkedIn wins back to the website team.",
 "alone": false
@@ -455,7 +455,7 @@
 "id": "recommender",
 "label": "Recommender",
 "team": "trade",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Turns the Analyst's confirmed findings into proposals for the Supervisor.",
 "alone": false
@@ -653,7 +653,7 @@
 "id": "goalsup",
 "label": "Goal Supervisors",
 "team": "over",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "One for the website and one for trading. Every day they aim the teams at Gary's goals and break loops; every week they step back and think.",
 "alone": false
@@ -665,7 +665,7 @@
 "ok": true,
 "private": false,
 "desc": "A separate worker that checks every Goal Supervisor move against the evidence before it happens, so nobody marks their own homework.",
-"alone": false
+"alone": true
 },
 {
 "id": "outcomes",
@@ -781,79 +781,79 @@
 "from": "engine",
 "to": "writer",
 "what": "one writing job an hour",
-"ok": true
+"ok": false
 },
 {
 "from": "wade",
 "to": "writer",
 "what": "drafting",
-"ok": true
+"ok": false
 },
 {
 "from": "wade",
 "to": "engine",
 "what": "writing",
-"ok": true
+"ok": false
 },
 {
 "from": "wade",
 "to": "depts",
 "what": "SEO analysis",
-"ok": true
+"ok": false
 },
 {
 "from": "wade",
 "to": "supervisor_w",
 "what": "root-causing",
-"ok": true
+"ok": false
 },
 {
 "from": "wade",
 "to": "strategist",
 "what": "goal planning",
-"ok": true
+"ok": false
 },
 {
 "from": "wade",
 "to": "imgbrief",
 "what": "image prompts",
-"ok": true
+"ok": false
 },
 {
 "from": "wade",
 "to": "listening",
 "what": "summaries",
-"ok": true
+"ok": false
 },
 {
 "from": "wade",
 "to": "results",
 "what": "results notes",
-"ok": true
+"ok": false
 },
 {
 "from": "wade",
 "to": "notebook",
 "what": "notes",
-"ok": true
+"ok": false
 },
 {
 "from": "wade",
 "to": "shipped",
 "what": "closing the loop",
-"ok": true
+"ok": false
 },
 {
 "from": "wade",
 "to": "analyst",
 "what": "trade analysis",
-"ok": true
+"ok": false
 },
 {
 "from": "wade",
 "to": "recommender",
 "what": "proposals",
-"ok": true
+"ok": false
 },
 {
 "from": "notebook",
@@ -961,7 +961,7 @@
 "from": "wade",
 "to": "review",
 "what": "Triage and departments",
-"ok": true
+"ok": false
 },
 {
 "from": "depts",
@@ -1015,7 +1015,7 @@
 "from": "dashboard_w",
 "to": "gary",
 "what": "",
-"ok": false
+"ok": true
 },
 {
 "from": "gary",
@@ -1141,7 +1141,7 @@
 "from": "wade",
 "to": "observatory",
 "what": "",
-"ok": true
+"ok": false
 },
 {
 "from": "observatory",
@@ -1171,7 +1171,7 @@
 "from": "recommender",
 "to": "supervisor_t",
 "what": "proposals",
-"ok": false
+"ok": true
 },
 {
 "from": "fill",
@@ -1357,31 +1357,31 @@
 "from": "goalsup",
 "to": "indaud",
 "what": "every move, checked by someone else",
-"ok": true
+"ok": false
 },
 {
 "from": "goalsup",
 "to": "upgrader",
 "what": "which pages to improve first",
-"ok": true
+"ok": false
 },
 {
 "from": "goalsup",
 "to": "engine",
 "what": "goal topics first",
-"ok": true
+"ok": false
 },
 {
 "from": "goalsup",
 "to": "dashboard_w",
 "what": "",
-"ok": true
+"ok": false
 },
 {
 "from": "goalsup",
 "to": "ideatester",
 "what": "ideas to test (no money)",
-"ok": true
+"ok": false
 },
 {
 "from": "ideatester",
@@ -1501,19 +1501,19 @@
 "from": "socialcoach",
 "to": "gary",
 "what": "weekly brief, read by the Social media project",
-"ok": false
+"ok": true
 },
 {
 "from": "socialcoach",
 "to": "goalsup",
 "what": "LinkedIn wins worth using on the website",
-"ok": false
+"ok": true
 },
 {
 "from": "socialcoach",
 "to": "socialwriter",
 "what": "the week's ideas",
-"ok": false
+"ok": true
 },
 {
 "from": "gary",
@@ -1567,7 +1567,7 @@
 "from": "goalsup",
 "to": "coach",
 "what": "the Supervisors' moves and verdicts",
-"ok": true
+"ok": false
 },
 {
 "from": "coach",
