@@ -1,5 +1,5 @@
 {
-"checked": "13 Dec 2026, 19:36",
+"checked": "14 Dec 2026, 19:36",
 "nodes": [
 {
 "id": "goal_profile",
@@ -392,10 +392,10 @@
 "id": "outreach",
 "label": "Outreach team",
 "team": "career",
-"ok": true,
+"ok": false,
 "private": true,
 "desc": "A private agent. It stays on the map so you can see it is connected, but what it does is kept private.",
-"alone": false
+"alone": true
 },
 {
 "id": "social",
@@ -455,7 +455,7 @@
 "id": "recommender",
 "label": "Recommender",
 "team": "trade",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Turns the Analyst's confirmed findings into proposals for the Supervisor.",
 "alone": false
@@ -653,7 +653,7 @@
 "id": "goalsup",
 "label": "Goal Supervisors",
 "team": "over",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "One for the website and one for trading. Every day they aim the teams at Gary's goals and break loops; every week they step back and think.",
 "alone": false
@@ -665,7 +665,7 @@
 "ok": true,
 "private": false,
 "desc": "A separate worker that checks every Goal Supervisor move against the evidence before it happens, so nobody marks their own homework.",
-"alone": true
+"alone": false
 },
 {
 "id": "outcomes",
@@ -1129,7 +1129,7 @@
 "from": "outreach",
 "to": "goal_profile",
 "what": "",
-"ok": true
+"ok": false
 },
 {
 "from": "observatory",
@@ -1171,7 +1171,7 @@
 "from": "recommender",
 "to": "supervisor_t",
 "what": "proposals",
-"ok": true
+"ok": false
 },
 {
 "from": "fill",
@@ -1315,7 +1315,7 @@
 "from": "outreach",
 "to": "outcomes",
 "what": "",
-"ok": true
+"ok": false
 },
 {
 "from": "observatory",
@@ -1357,31 +1357,31 @@
 "from": "goalsup",
 "to": "indaud",
 "what": "every move, checked by someone else",
-"ok": false
+"ok": true
 },
 {
 "from": "goalsup",
 "to": "upgrader",
 "what": "which pages to improve first",
-"ok": false
+"ok": true
 },
 {
 "from": "goalsup",
 "to": "engine",
 "what": "goal topics first",
-"ok": false
+"ok": true
 },
 {
 "from": "goalsup",
 "to": "dashboard_w",
 "what": "",
-"ok": false
+"ok": true
 },
 {
 "from": "goalsup",
 "to": "ideatester",
 "what": "ideas to test (no money)",
-"ok": false
+"ok": true
 },
 {
 "from": "ideatester",
@@ -1567,7 +1567,7 @@
 "from": "goalsup",
 "to": "coach",
 "what": "the Supervisors' moves and verdicts",
-"ok": false
+"ok": true
 },
 {
 "from": "coach",
