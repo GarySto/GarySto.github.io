@@ -38,6 +38,9 @@ Certifications: Microsoft Certified: AI Business Professional (AB-730), Microsof
 
 ## Recent articles
 
+- [Mapping AI Automation Flaws](https://garystow.co.uk/articles/mapping-ai-automation-flaws/):
+  I mapped every task and fix in my automation system, ensuring
+  nothing goes unnoticed.
 - [I built a Roman town-building game for my daughter's history topic](https://garystow.co.uk/articles/i-built-a-roman-town-building-game-for-my-daughter-s/):
   my daughter's Year 4 topic is the Romans, so I built Roman Road, a
   free town-building game where children build Roman Britain mission
