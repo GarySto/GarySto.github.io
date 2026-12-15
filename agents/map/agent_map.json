@@ -1,5 +1,5 @@
 {
-"checked": "14 Dec 2026, 19:36",
+"checked": "15 Dec 2026, 19:36",
 "nodes": [
 {
 "id": "goal_profile",
@@ -32,10 +32,10 @@
 "id": "wade",
 "label": "Wade (local AI)",
 "team": "hub",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Gary's local AI model, running on his home PC through LM Studio. Wade drafts articles, runs the website departments and the Supervisor, and scores work for the other teams. A queue makes jobs take turns so he never overloads.",
-"alone": true
+"alone": false
 },
 {
 "id": "datapull",
@@ -68,7 +68,7 @@
 "id": "engine",
 "label": "Content Engine",
 "team": "web",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Decides what to write next, one job an hour: Gary's own requests first, then his ideas, his best LinkedIn posts, target search terms and the news.",
 "alone": false
@@ -95,7 +95,7 @@
 "id": "editor",
 "label": "Editor (Gemini)",
 "team": "web",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "An independent marker from a different AI company. Every week it marks every live article out of 100, from the point of view of a reader deciding whether to link to it, use it or come back to it. 80 is the pass mark.",
 "alone": false
@@ -392,10 +392,10 @@
 "id": "outreach",
 "label": "Outreach team",
 "team": "career",
-"ok": false,
+"ok": true,
 "private": true,
 "desc": "A private agent. It stays on the map so you can see it is connected, but what it does is kept private.",
-"alone": true
+"alone": false
 },
 {
 "id": "social",
@@ -455,7 +455,7 @@
 "id": "recommender",
 "label": "Recommender",
 "team": "trade",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Turns the Analyst's confirmed findings into proposals for the Supervisor.",
 "alone": false
@@ -781,79 +781,79 @@
 "from": "engine",
 "to": "writer",
 "what": "one writing job an hour",
-"ok": false
+"ok": true
 },
 {
 "from": "wade",
 "to": "writer",
 "what": "drafting",
-"ok": false
+"ok": true
 },
 {
 "from": "wade",
 "to": "engine",
 "what": "writing",
-"ok": false
+"ok": true
 },
 {
 "from": "wade",
 "to": "depts",
 "what": "SEO analysis",
-"ok": false
+"ok": true
 },
 {
 "from": "wade",
 "to": "supervisor_w",
 "what": "root-causing",
-"ok": false
+"ok": true
 },
 {
 "from": "wade",
 "to": "strategist",
 "what": "goal planning",
-"ok": false
+"ok": true
 },
 {
 "from": "wade",
 "to": "imgbrief",
 "what": "image prompts",
-"ok": false
+"ok": true
 },
 {
 "from": "wade",
 "to": "listening",
 "what": "summaries",
-"ok": false
+"ok": true
 },
 {
 "from": "wade",
 "to": "results",
 "what": "results notes",
-"ok": false
+"ok": true
 },
 {
 "from": "wade",
 "to": "notebook",
 "what": "notes",
-"ok": false
+"ok": true
 },
 {
 "from": "wade",
 "to": "shipped",
 "what": "closing the loop",
-"ok": false
+"ok": true
 },
 {
 "from": "wade",
 "to": "analyst",
 "what": "trade analysis",
-"ok": false
+"ok": true
 },
 {
 "from": "wade",
 "to": "recommender",
 "what": "proposals",
-"ok": false
+"ok": true
 },
 {
 "from": "notebook",
@@ -877,7 +877,7 @@
 "from": "editor",
 "to": "upgrader",
 "what": "the weakest pages and what to fix",
-"ok": true
+"ok": false
 },
 {
 "from": "upgrader",
@@ -961,7 +961,7 @@
 "from": "wade",
 "to": "review",
 "what": "Triage and departments",
-"ok": false
+"ok": true
 },
 {
 "from": "depts",
@@ -1129,7 +1129,7 @@
 "from": "outreach",
 "to": "goal_profile",
 "what": "",
-"ok": false
+"ok": true
 },
 {
 "from": "observatory",
@@ -1141,7 +1141,7 @@
 "from": "wade",
 "to": "observatory",
 "what": "",
-"ok": false
+"ok": true
 },
 {
 "from": "observatory",
@@ -1171,7 +1171,7 @@
 "from": "recommender",
 "to": "supervisor_t",
 "what": "proposals",
-"ok": false
+"ok": true
 },
 {
 "from": "fill",
@@ -1315,7 +1315,7 @@
 "from": "outreach",
 "to": "outcomes",
 "what": "",
-"ok": false
+"ok": true
 },
 {
 "from": "observatory",
