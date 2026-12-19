@@ -1,5 +1,5 @@
 {
-"checked": "18 Dec 2026, 19:36",
+"checked": "19 Dec 2026, 19:36",
 "nodes": [
 {
 "id": "goal_profile",
@@ -77,7 +77,7 @@
 "id": "writer",
 "label": "Content Writer",
 "team": "web",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Wade drafting an article from Gary's own facts, notes and feedback, kept inside a size budget so nothing gets cut off.",
 "alone": false
@@ -299,15 +299,6 @@
 "alone": false
 },
 {
-"id": "taskhealth_w",
-"label": "Website Task Health",
-"team": "web",
-"ok": true,
-"private": false,
-"desc": "Reads the result of every website scheduled task and explains any failure in plain English.",
-"alone": false
-},
-{
 "id": "village",
 "label": "Village Publish",
 "team": "web",
@@ -323,15 +314,6 @@
 "ok": true,
 "private": false,
 "desc": "Publishes the Kids Games pages.",
-"alone": false
-},
-{
-"id": "syndication",
-"label": "Syndication (dev.to)",
-"team": "web",
-"ok": true,
-"private": false,
-"desc": "Shares finished technical articles on dev.to with a link back to the original, one at a time.",
 "alone": false
 },
 {
@@ -865,7 +847,7 @@
 "from": "writer",
 "to": "truth",
 "what": "every finished draft",
-"ok": false
+"ok": true
 },
 {
 "from": "site",
@@ -895,7 +877,7 @@
 "from": "truth",
 "to": "dashboard_w",
 "what": "",
-"ok": false
+"ok": true
 },
 {
 "from": "gary",
@@ -1090,12 +1072,6 @@
 "ok": true
 },
 {
-"from": "site",
-"to": "syndication",
-"what": "cross-posts",
-"ok": true
-},
-{
 "from": "catchup",
 "to": "review",
 "what": "re-runs missed reviews",
@@ -1108,21 +1084,15 @@
 "ok": true
 },
 {
-"from": "taskhealth_w",
+"from": "taskhealth_t",
 "to": "auditor",
-"what": "task results",
+"what": "task results (every scheduled job)",
 "ok": true
 },
 {
 "from": "site",
 "to": "goal_profile",
 "what": "search impressions",
-"ok": true
-},
-{
-"from": "syndication",
-"to": "goal_profile",
-"what": "reach",
 "ok": true
 },
 {
@@ -1495,7 +1465,7 @@
 "from": "writer",
 "to": "socialcoach",
 "what": "new website articles to re-tell for LinkedIn",
-"ok": false
+"ok": true
 },
 {
 "from": "socialcoach",
