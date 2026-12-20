@@ -1,5 +1,5 @@
 {
-"checked": "19 Dec 2026, 19:36",
+"checked": "20 Dec 2026, 19:36",
 "nodes": [
 {
 "id": "goal_profile",
@@ -41,7 +41,7 @@
 "id": "datapull",
 "label": "Data pull",
 "team": "web",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Pulls search, analytics and behaviour data for the website every day, so every other agent works from real numbers. If the PC was off, the Catch-Up restarts it.",
 "alone": false
@@ -608,7 +608,7 @@
 "id": "taskhealth_t",
 "label": "Task Health Watchdog",
 "team": "trade",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Checks every scheduled task across the whole system and explains any failure.",
 "alone": false
