@@ -1,5 +1,5 @@
 {
-"checked": "20 Dec 2026, 19:36",
+"checked": "21 Dec 2026, 19:36",
 "nodes": [
 {
 "id": "goal_profile",
@@ -419,7 +419,7 @@
 "id": "actions",
 "label": "Trading runs (GitHub)",
 "team": "trade",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "The trading system's scheduled runs: scanning the market and placing practice orders for each strategy on a timetable.",
 "alone": false
