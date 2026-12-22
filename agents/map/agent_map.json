@@ -1,5 +1,5 @@
 {
-"checked": "21 Dec 2026, 19:36",
+"checked": "22 Dec 2026, 19:35",
 "nodes": [
 {
 "id": "goal_profile",
@@ -608,7 +608,7 @@
 "id": "taskhealth_t",
 "label": "Task Health Watchdog",
 "team": "trade",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "Checks every scheduled task across the whole system and explains any failure.",
 "alone": false
