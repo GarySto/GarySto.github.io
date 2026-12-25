@@ -1,5 +1,5 @@
 {
-"checked": "24 Dec 2026, 19:36",
+"checked": "25 Dec 2026, 19:35",
 "nodes": [
 {
 "id": "goal_profile",
@@ -410,7 +410,7 @@
 "id": "socialwriter",
 "label": "Social Writer",
 "team": "career",
-"ok": true,
+"ok": false,
 "private": false,
 "desc": "Writes finished LinkedIn posts from Gary's own words. Only posts predicted 70 or more reach him, and every edit and 'no' teaches it.",
 "alone": false
@@ -419,7 +419,7 @@
 "id": "actions",
 "label": "Trading runs (GitHub)",
 "team": "trade",
-"ok": false,
+"ok": true,
 "private": false,
 "desc": "The trading system's scheduled runs: scanning the market and placing practice orders for each strategy on a timetable.",
 "alone": false
@@ -1495,7 +1495,7 @@
 "from": "socialwriter",
 "to": "gary",
 "what": "finished posts to copy",
-"ok": true
+"ok": false
 },
 {
 "from": "social",
