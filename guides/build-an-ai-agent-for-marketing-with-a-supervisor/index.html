@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build an AI agent for marketing with a supervisor — Gary Stow</title>
+<meta name="description" content="How to build an AI agent team for PPC with a supervisor in Claude Code. It&#x27;s the setup I run at home, with the files, steps and fixes.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://garystow.co.uk/guides/build-an-ai-agent-for-marketing-with-a-supervisor/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Build an AI agent for marketing with a supervisor">
+<meta property="og:description" content="How to build an AI agent team for PPC with a supervisor in Claude Code. It&#x27;s the setup I run at home, with the files, steps and fixes.">
+<meta property="og:url" content="https://garystow.co.uk/guides/build-an-ai-agent-for-marketing-with-a-supervisor/">
+<meta property="og:image" content="https://garystow.co.uk/guides/build-an-ai-agent-for-marketing-with-a-supervisor/build-an-ai-agent-for-marketing-with-a-supervisor.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Build an AI agent for marketing with a supervisor",
+  "author": {"@type": "Person", "name": "Gary Stow", "url": "https://garystow.co.uk/"},
+  "datePublished": "2026-12-26",
+  "url": "https://garystow.co.uk/guides/build-an-ai-agent-for-marketing-with-a-supervisor/"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/site.css?v=8096f9d0">
+<script src="/assets/consent.js?v=20261024"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5S939E9N5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5S939E9N5T');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "y7l6l2ea33");
+</script>
+<script>(function(w,d,t,u,o){w[u]=w[u]||[],o.ts=(new Date).getTime();var n=d.createElement(t); n.src="https://bat.bing.net/bat.js?ti="+o.ti+("uetq"!=u?"&q="+u:""),n.async=1, n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&"loaded"!==s&&"complete"!==s||( o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad"),n.onload=n.onreadystatechange=null)}; var i=d.getElementsByTagName(t)[0];i.parentNode.insertBefore(n,i); })(window,document,"script","uetq",{ti:"73014612", enableAutoSpaTracking: true});</script>
+<style>
+/* 8 Oct 2026: code in step-by-step articles - large, high contrast, never wider than the page */
+.article-body pre.code-block { background: #1d1a16; color: #f5f2eb; padding: 1.1rem 1.25rem; margin: 1.25rem 0 1.75rem; overflow-x: auto; max-width: 100%; border-radius: 4px; font-size: 0.95rem; line-height: 1.55; }
+.article-body pre.code-block code { font-family: var(--mono, monospace); background: none; padding: 0; color: inherit; white-space: pre; }
+.article-body code { font-family: var(--mono, monospace); background: #ece6da; padding: 0.1em 0.35em; border-radius: 3px; font-size: 0.92em; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="/" class="logo">Gary Stow</a>
+  <script src="/assets/nav.js?v=f9a349e0"></script>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <nav id="site-nav" aria-label="Main">
+    <a href="/work/">Work</a>
+    <a href="/village/" class="nav-sub">The Village</a>
+    <a href="/agents/" class="nav-sub">AI teams and agents</a>
+    <a href="/lab/" class="nav-sub">Trading Research Lab</a>
+    <a href="/articles/">Articles</a>
+    <a href="/news/" class="nav-sub">News roundup</a>
+    <a href="/guides/" class="active">Guides</a>
+    <a href="/consulting/">Consulting</a>
+    <a href="/training/" class="nav-sub">Training</a>
+    <a href="/speaking/">Speaking</a>
+    <a href="/#about">About</a>
+    <a href="/contact/">Contact</a>
+    <a href="/guides/how-to-use-ai-to-find-jobs-that-fit-you/" class="nav-cta">Free AI Job Finder &#8594;</a>
+  </nav>
+</header>
+
+<div class="page-hero">
+  <a href="/guides/" class="article-back">← All guides</a>
+  <div class="hero-label">Guide</div>
+  <h1>Build an AI agent for marketing with a supervisor</h1>
+  <div class="article-meta">Guide · Last reviewed December 2026 · Gary Stow, performance marketing and AI</div>
+  <p class="article-disclosure" style="font-size:0.85rem;color:var(--muted);margin-top:0.6rem;font-style:italic">Written by Gary Stow with help from AI tools. Every fact is checked and every article is approved by Gary before it goes live.</p>
+</div>
+
+<section>
+  <img src="/guides/build-an-ai-agent-for-marketing-with-a-supervisor/build-an-ai-agent-for-marketing-with-a-supervisor.webp" width="1200" height="686" fetchpriority="high" decoding="async" alt="a man in a shirt and tie sitting at the top of a wooden stepladder, looking out, with a teal screwdriver and a teal paintbrush resting on the steps below him" class="article-hero-img">
+  <div class="article-body">
+
+    <p>## Build an AI agent for marketing, with a supervisor in charge</p>
+
+    <p>If you've tried a single chatbot for PPC work, you'll know the ceiling. One long chat tries to be your search terms analyst, your reporting assistant and your copy checker all at once, and it gets muddled. This guide shows you how to build an AI agent for marketing as a small team instead, with a supervisor that hands each job to the right specialist. It's the same shape as the setup I run at home, and you can build a first version in an afternoon.</p>
+
+    <p>I'll keep the examples to PPC, but nothing here is locked to it. This guide is the hands-on version, so you can follow it with the files open.</p>
+
+    <h3>Who this guide is for</h3>
+
+    <p>This is for PPC managers, marketers and small business owners who are comfortable in a folder on their computer and a terminal window, but who aren't developers. By the end you'll have a working team of three specialist agents and a supervisor, set up as plain text files in a project folder. You'll also have a rule for what the team may do on its own and what needs your click, which matters more than any of the agents.</p>
+
+    <h3>What you'll need</h3>
+
+    <ul>
+      <li><strong>Claude Code</strong>, Anthropic's coding and agent tool, installed and signed in. Follow the install steps in the <a href="https://code.claude.com/docs/en/sub-agents" target="_blank" rel="noopener">Claude Code documentation</a> if you haven't done it yet.</li>
+      <li><strong>A project folder</strong> on your computer. I'd call it something like <code>ppc-agents</code>.</li>
+      <li><strong>A text editor.</strong> Notepad is fine.</li>
+      <li><strong>Time.</strong> Allow about an hour for the first working version, and a few more evenings of tweaking.</li>
+      <li><strong>Cost.</strong> There's no separate fee for subagents. Their usage counts towards the same limits as your normal Claude Code conversation. I can't give you a fixed £ figure because it depends on your plan. Be aware that Anthropic reports multi-agent setups using far more tokens than a single chat (about 15 times a chat in their own Research feature), so keep your first team small.</li>
+      <li><strong>Optional.</strong> An API key from the Claude Console, only if you want to rebuild the team in code in Step 7.</li>
+    </ul>
+
+    <h3>Step 1 Decide what the team is for</h3>
+
+    <p>Before you touch a file, open a blank document and write one sentence on the problem you want the team to solve. I'd write something like "Every Monday I need search term waste, a reporting summary and an ad copy check without doing the lot myself."</p>
+
+    <p>Then write a SMART goal for version one, so you know when it's finished. This is the advice I'd give anyone starting this weekend. Until it's on paper it's a wishy-washy dream, and once you've written it down, things start to snowball. Don't build a team for the sake of it. If you'd only use it once, do the job yourself.</p>
+
+    <p><strong>What you should see.</strong> A single sentence and a single measurable goal, in a document you can find again. If you've got ten goals, cut it down to one.</p>
+
+    <h3>Step 2 Create the project folder and the agents folder</h3>
+
+    <ol>
+      <li>Create a folder called <code>ppc-agents</code>.</li>
+      <li>Inside it, create a folder called <code>.claude</code>, and inside that a folder called <code>agents</code>.</li>
+      <li>Open a terminal in the <code>ppc-agents</code> folder and start <a href="https://code.claude.com/docs/en/sub-agents" target="_blank" rel="noopener">Claude Code</a> by typing <code>claude</code>.</li>
+    </ol>
+
+    <p>Project subagents live in <code>.claude/agents/</code>. If you'd rather have agents available in every project, personal ones go in <code>~/.claude/agents/</code>. If two agents share a name, the project one wins.</p>
+
+    <p><strong>What you should see.</strong> Claude Code opens in that folder, and the folder structure <code>ppc-agents/.claude/agents/</code> exists, even though it's empty.</p>
+
+    <h3>Step 3 Write your first specialist as a Markdown file</h3>
+
+    <p>Each specialist is one Markdown file with a short block of settings at the top, called YAML frontmatter. Only <code>name</code> and <code>description</code> are required. Everything below the settings becomes that agent's instructions.</p>
+
+    <p>In the <code>agents</code> folder, create <code>search-terms-reviewer.md</code> and paste this in.</p>
+
+    <pre class="code-block"><code>---
+name: search-terms-reviewer
+description: Reviews exported search term and negative keyword data for wasted spend and gaps. Use for any search term question.
+tools: Read, Grep, Glob
+---
+You're a PPC manager reviewing search terms.
+The goal and constraints will be given to you in the task.
+Only use the files you're given. If you're missing data, say what is missing instead of guessing.
+For every finding, quote the exact row it came from.
+Report findings only. Never edit files or change anything.</code></pre>
+
+    <p>The <code>description</code> line is the one that matters most. The supervisor chooses who to hand work to by matching the task against each description, so write it as "what this agent does and when to use it". The <code>tools</code> line limits the agent to reading, which is deliberate, because a specialist that can only read can't break anything.</p>
+
+    <p><strong>What you should see.</strong> The file saved in <code>.claude/agents/</code>. Claude Code picks up changes to this folder within a few seconds, so you don't need to restart it.</p>
+
+    <h3>Step 4 Add two more specialists</h3>
+
+    <p>Repeat Step 3 twice more so the team has real departments. The reason for splitting it up is the same reason you'd hire the best person for each job rather than one person doing three. It also makes it much easier to find what broke, because you only need to fix one file.</p>
+
+    <p>Create <code>reporting-analyst.md</code> with a description along the lines of "Turns exported performance data into a weekly summary with the reasons behind changes. Use for any reporting request." Then create <code>ad-copy-checker.md</code> with "Checks draft ad copy against the brief and character limits. Use for any ad copy review."</p>
+
+    <p>Give each its own short instructions in the same pattern as Step 3, covering the role, what it must use, what it must never do and how it should report back. Keep each one short. If you find yourself writing a page of micromanaging detail, you might as well have done the job yourself.</p>
+
+    <p><strong>What you should see.</strong> Three files in <code>.claude/agents/</code>, each with a distinct, one-line description that doesn't overlap with the others. Overlapping descriptions are the number one reason the wrong agent gets picked.</p>
+
+    <h3>Step 5 Make the main session your supervisor</h3>
+
+    <p>In Claude Code, the main conversation acts as the supervisor. It hands work to subagents through a tool called "Agent" (it was called "Task" before version 2.1.63). You tell it how to behave in a file called <code>CLAUDE.md</code>, which Claude Code reads at the start of each session.</p>
+
+    <p>In the <code>ppc-agents</code> folder, create <code>CLAUDE.md</code> and paste in the following.</p>
+
+    <pre class="code-block"><code>You're the supervisor of a small PPC team.
+For any task, choose the specialist whose description fits best, and hand the work over.
+Never do a specialist's job yourself.
+When a specialist finishes, check the answer quotes its sources before passing it on.
+Never change a live account, send anything to a client or publish anything.
+Prepare it, then stop and ask me for the final click.
+If a problem has already been reported once, group it into one message instead of repeating it.</code></pre>
+
+    <p>The last two rules come from how I run my own setup. Early on I got hundreds of near-identical alerts about one underlying problem, and it was overwhelming. The fix was to treat it as one problem, answer it once and roll the answer out everywhere else. At home I let the system make some changes itself, but anything that goes live, goes public or goes to a client needs my final click. If an agent gets something wrong, the blame lands on me and not on the tool, so I'd rather push that button myself.</p>
+
+    <p><strong>What you should see.</strong> Next time you start Claude Code in this folder, the supervisor follows these rules. You can check by asking "what are your rules?" and reading its answer back against your file.</p>
+
+    <h3>Step 6 Run a real task and watch the hand-off</h3>
+
+    <p>Put a real export in the folder, for example a search terms report downloaded from your ad platform. Then ask the supervisor in plain words.</p>
+
+    <pre class="code-block"><code>Use the search terms file in this folder. Our goal is [your goal]. Our constraints are [your constraints]. Find wasted spend and hand me a short summary with the exact rows you used.</code></pre>
+
+    <p>Watch the terminal. The supervisor should call the Agent tool and name the specialist it's handing the work to. When it comes back, don't just accept it. Open the spreadsheet, check the rows it quoted and do the sums yourself. I'd also ask a second agent to check the first one's work, because checking your own work doesn't catch much. Anthropic describes this as an evaluator-optimizer loop, where one model checks another's output.</p>
+
+    <p><strong>What you should see.</strong> A visible hand-off to a named agent, a response that quotes specific rows, and numbers you can match against your own file. If the answer arrives with no hand-off at all, jump to the section below.</p>
+
+    <h3>Step 7 Optional, rebuild the team in code with the Agent SDK</h3>
+
+    <p>If you later want the team to run on a schedule rather than in a chat, the Claude Agent SDK defines subagents in code through an <code>agents</code> option. Each definition needs a <code>description</code> and a <code>prompt</code>, and you add "Agent" to the allowed tools so delegation is approved automatically.</p>
+
+    <ol>
+      <li>Install <code>claude-agent-sdk</code> for Python or <code>@anthropic-ai/claude-agent-sdk</code> for TypeScript. You'll need Python 3.10 or newer, or Node.js 18.14 or newer.</li>
+      <li>Create an API key in the Claude Console and set it as <code>ANTHROPIC_API_KEY</code>.</li>
+      <li>Set a spending cap with <code>max_budget_usd</code> in Python or <code>maxBudgetUsd</code> in TypeScript. A cap exists but isn't on by default, so set it yourself.</li>
+    </ol>
+
+    <p>Anthropic says third-party developers can't offer claude.ai login or its rate limits in agents built on the SDK without prior approval, so give your own users an API key route instead.</p>
+
+    <p><strong>What you should see.</strong> The same three specialists and supervisor behaving the way they did in the terminal, only now started from a script.</p>
+
+    <h3>Keep it small, and know when not to build a team</h3>
+
+    <p>Anthropic's own guide advises using the simplest solution that works and only adding complexity when you need it. Their multi-agent research setup beat a single agent by a wide margin on their own tests, but it used far more tokens, and they say it fits poorly where agents depend heavily on each other. So, "build the team, don't be the team". If you keep doing the work for them, you're wasting resource. Identify the problem, build the team to solve it, watch them work and step in with advice where it's needed. If it doesn't work, tweak it. If it's a one-off, just do it yourself.</p>
+
+    <p>You should also keep an eye on what the big platforms are doing. Google has announced <a href="https://blog.google/products/ads-commerce/ask-advisor/" target="_blank" rel="noopener">Ask Advisor</a>, an agent that coordinates its expert agents across Google Ads, Google Analytics and Merchant Center, and has since added <a href="https://blog.google/products/ads-commerce/google-ads-analytics-ai-updates/" target="_blank" rel="noopener">more features in Google Ads and Analytics</a>. The posts don't describe an approval step before the agent acts, which is exactly why I keep my own team on a short leash.</p>
+
+    <h3>What I'd do next</h3>
+
+    <p>Once the team works, the thing that goes wrong isn't the agents, it's the links between them. When I reviewed my own system, the faults were mostly in the hand-offs, with agents looking busy while work never reached the next one. That's why I built the <a href="/agents/map/">agent map</a>, where each light is an agent, each line is a hand-off and a broken link turns red. Even with three agents, sketch your hand-offs on paper. Who sends work to whom, and who checks it?</p>
+
+    <h3>If it goes wrong</h3>
+
+    <ul>
+      <li><strong>Typing <code>/agents</code> just prints a reminder instead of opening a wizard.</strong> That's normal in current versions. The interactive wizard with the Running and Library tabs only existed up to version 2.1.197. Ask Claude in plain words to create or edit an agent, or write the file yourself as in Step 3.</li>
+      <li><strong>The supervisor does the job itself and never calls a specialist.</strong> Your descriptions are too vague or overlap. Rewrite each <code>description</code> to say what the agent does and when to use it, and add "Never do a specialist's job yourself" to <code>CLAUDE.md</code>.</li>
+      <li><strong>A new agent file isn't being picked up.</strong> Check it sits directly in <code>.claude/agents/</code> and ends in <code>.md</code>. Check the frontmatter has <code>name</code> and <code>description</code> between the two <code>---</code> lines. Edits should appear within a few seconds without a restart.</li>
+      <li><strong>The wrong version of an agent runs.</strong> If two agents share a name, the one in your project folder wins over the one in <code>~/.claude/agents/</code>. Rename one of them.</li>
+      <li><strong>An old guide tells you to allow a tool called "Task".</strong> It was renamed "Agent" in version 2.1.63. Use "Agent" in current versions.</li>
+      <li><strong>Agents keep spawning more agents and usage climbs.</strong> By default a subagent can spawn its own subagents, up to three layers below the main conversation. Set the environment variable <code>CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH=1</code> to turn nesting off.</li>
+      <li><strong>Usage runs out quickly.</strong> Subagents share your normal limits and multi-agent work is token hungry. Cut the team down, shorten the files you feed it and tell it exactly what to pull.</li>
+      <li><strong>Numbers don't add up.</strong> Ask for the exact rows or formulas it used, then check with a calculator. Hold your LLM accountable.</li>
+    </ul>
+
+    <h3>Stuck? Copy this prompt into an AI assistant</h3>
+
+    <pre class="code-block"><code>I'm a PPC marketer, not a developer, building a small AI agent team in Claude Code. I have a folder called ppc-agents with .claude/agents/ inside it, a CLAUDE.md supervisor file, and three agent files written as Markdown with YAML frontmatter (name, description, tools). The problem is [describe exactly what you see, and paste any error text]. Here are my files [paste them]. Please explain in plain English what is wrong, give me the corrected file contents, and tell me how to check it worked. Don't suggest anything that lets an agent change a live ad account or send anything to a client without my approval.</code></pre>
+
+    <h3>Sources</h3>
+
+    <ul>
+      <li><a href="https://code.claude.com/docs/en/sub-agents" target="_blank" rel="noopener">Claude Code documentation, create custom subagents</a></li>
+      <li><a href="https://code.claude.com/docs/en/agent-sdk/subagents" target="_blank" rel="noopener">Claude Agent SDK documentation, subagents</a></li>
+      <li><a href="https://code.claude.com/docs/en/agent-sdk/quickstart" target="_blank" rel="noopener">Claude Agent SDK quickstart</a></li>
+      <li><a href="https://www.anthropic.com/research/building-effective-agents" target="_blank" rel="noopener">Anthropic, Building effective agents</a></li>
+      <li><a href="https://www.anthropic.com/engineering/multi-agent-research-system" target="_blank" rel="noopener">Anthropic, How we built our multi-agent research system</a></li>
+      <li><a href="https://blog.google/products/ads-commerce/ask-advisor/" target="_blank" rel="noopener">Google, Ask Advisor</a></li>
+      <li><a href="https://blog.google/products/ads-commerce/google-ads-analytics-ai-updates/" target="_blank" rel="noopener">Google, Ask Advisor updates for Google Ads and Analytics</a></li>
+    </ul>
+
+  </div>
+</section>
+
+<section id="contact" class="contact-band">
+  <h2>Want to talk about Build an AI agent for marketing with a supervisor?</h2>
+  <p>Get in touch if this is relevant to what you're working on.</p>
+  <div class="cta-row">
+    <a href="/contact/" class="btn btn-accent">Contact ↗</a>
+    <a href="/guides/" class="btn">More guides</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">Gary Stow · 2026 · Built with Python, Streamlit &amp; Claude</div>
+  <div class="footer-links">
+    <a href="/contact/">Contact</a>
+    <a href="/news/">News</a>
+    <a href="/village/">Village</a>
+    <a href="/lab/">Lab</a>
+    <a href="https://linkedin.com/in/garystow" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://github.com/GarySto" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="/privacy/">Privacy</a>
+  </div>
+</footer>
+
+</body>
+</html>
