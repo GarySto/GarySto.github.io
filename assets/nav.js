@@ -217,6 +217,20 @@
     });
   }
 
+  /* Enquiry clicks (28 Dec 2026): the March 2027 target is "at least 1 real enquiry", and nothing counted them. When
+     someone clicks an email link, or the LinkedIn link on a "work with me" page, Google Analytics gets one event with the
+     page and the kind of link. Nothing about the visitor is sent, and "No thanks" on the cookie banner still switches
+     Google Analytics off. */
+  var WORK_PAGES = /^\/(consulting|training|speaking|contact)\//;
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a || !window.gtag) return;
+    var href = a.getAttribute("href"), page = location.pathname.replace(/index\.html$/, ""), method = "";
+    if (/^mailto:/i.test(href)) method = "email";
+    else if (WORK_PAGES.test(page) && /^https:\/\/([a-z]+\.)?linkedin\.com\/in\//i.test(href) && !a.closest("footer")) method = "linkedin";
+    if (method) window.gtag("event", "enquiry_click", { method: method, page: page });
+  });
+
   document.addEventListener("DOMContentLoaded", function () {
     try { fillFooter(); } catch (e) {}
     if (build()) return;
