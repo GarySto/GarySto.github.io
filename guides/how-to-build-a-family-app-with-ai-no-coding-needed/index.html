@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Build a Family App With AI (No Coding Needed) — Gary Stow</title>
+<meta name="description" content="How to build a private family app with AI when you can&#x27;t code, with the prompts I used, what to install and what mine looks like.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://garystow.co.uk/guides/how-to-build-a-family-app-with-ai-no-coding-needed/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Build a Family App With AI (No Coding Needed)">
+<meta property="og:description" content="How to build a private family app with AI when you can&#x27;t code, with the prompts I used, what to install and what mine looks like.">
+<meta property="og:url" content="https://garystow.co.uk/guides/how-to-build-a-family-app-with-ai-no-coding-needed/">
+<meta property="og:image" content="https://garystow.co.uk/guides/how-to-build-a-family-app-with-ai-no-coding-needed/how-to-build-a-family-app-with-ai-no-coding-needed.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Build a Family App With AI (No Coding Needed)",
+  "author": {"@type": "Person", "name": "Gary Stow", "url": "https://garystow.co.uk/"},
+  "datePublished": "2026-12-29",
+  "url": "https://garystow.co.uk/guides/how-to-build-a-family-app-with-ai-no-coding-needed/"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="/assets/site.css?v=8096f9d0">
+<script src="/assets/consent.js?v=20261024"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5S939E9N5T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5S939E9N5T');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "y7l6l2ea33");
+</script>
+<script>(function(w,d,t,u,o){w[u]=w[u]||[],o.ts=(new Date).getTime();var n=d.createElement(t); n.src="https://bat.bing.net/bat.js?ti="+o.ti+("uetq"!=u?"&q="+u:""),n.async=1, n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&"loaded"!==s&&"complete"!==s||( o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad"),n.onload=n.onreadystatechange=null)}; var i=d.getElementsByTagName(t)[0];i.parentNode.insertBefore(n,i); })(window,document,"script","uetq",{ti:"73014612", enableAutoSpaTracking: true});</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Build a Family App With AI (No Coding Needed)",
+  "description": "How to build a private family app with AI when you can't code, with the prompts I used, what to install and what mine looks like.",
+  "url": "https://garystow.co.uk/guides/how-to-build-a-family-app-with-ai-no-coding-needed/",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Step 1. Tell the AI what you want in your own words",
+      "text": "I didn't write a clever prompt. I told Claude about the Reddit post, the bottles of water in the garage and the loads of food in the cupboards, more or less as it came into my head. Then I asked it this."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 2. Decide what you don't want",
+      "text": "Claude's first idea was Jellyfin, which is a free media server that a lot of this would have come ready made with, and it even wrote me a script to install it. I hadn't run it, because by then I was downstairs on my phone and that was a job for when I was back at the PC. Reading it through I wasn't keen, because it was another bit of someone else's software and I wanted something that was ours. So this is what I sent back."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 3. Build the smallest version that works",
+      "text": "What Claude built is a small web server written in Python. All that means is my PC hands out web pages, a bit like a website that only exists inside our house. The first version was just a list of films you could tap and play. Here's one you can copy that asks for the same thing."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 4. Put it on your phone like an app",
+      "text": "You don't need the App Store for this. On an iPhone or iPad, open the address in Safari, tap Share, then tap Add to Home Screen. You get an icon next to all your other apps, and Claude made a proper Stow House one for ours."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 5. Be blunt about how it looks",
+      "text": "The first version worked, but it was ugly. I told Claude exactly that. My wife is going to be using it too, so I also asked for something that would make sense to her without me stood there explaining it."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 6. Add Wikipedia for when the internet is off",
+      "text": "This is the part that came straight from that Reddit post. Kiwix gives you whole websites as one big file, called a ZIM file, and a small program that turns the file back into pages you can search. I left the PC downloading while we slept."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 7. Sort out who can see what",
+      "text": "Our app has two sides, one for the girls and one for the grown-ups, and the grown-ups' side has a PIN. Films and comics stay hidden from the girls until I switch them on. Ask for that check to happen on the PC and not just on the page, because hiding a button doesn't stop anyone getting to what's behind it."
+    }
+  ]
+}
+</script>
+<style>
+/* 8 Oct 2026: code in step-by-step articles - large, high contrast, never wider than the page */
+.article-body pre.code-block { background: #1d1a16; color: #f5f2eb; padding: 1.1rem 1.25rem; margin: 1.25rem 0 1.75rem; overflow-x: auto; max-width: 100%; border-radius: 4px; font-size: 0.95rem; line-height: 1.55; }
+.article-body pre.code-block code { font-family: var(--mono, monospace); background: none; padding: 0; color: inherit; white-space: pre-wrap; overflow-wrap: anywhere; }
+.article-body code { font-family: var(--mono, monospace); background: #ece6da; padding: 0.1em 0.35em; border-radius: 3px; font-size: 0.92em; overflow-wrap: anywhere; }
+</style>
+<style>
+/* 11 Oct 2026: charts and pictures inside articles - full width, never wider than the page */
+.article-body figure.article-figure { margin: 1.5rem 0 2rem; }
+.article-body figure.article-figure img { display: block; width: 100%; height: auto; border-radius: 4px; border: 1px solid #e4e3df; }
+/* 18 Oct 2026: tap to enlarge, and wider than the text column on big screens so menu labels stay readable */
+.article-body figure.article-figure a.figure-zoom { display: block; cursor: zoom-in; }
+/* 18 Oct 2026: a tall screenshot (e.g. a menu) must never fill several screens - cap its height, centre it */
+.article-body figure.article-figure img { width: auto; max-width: 100%; max-height: 80vh; margin: 0 auto; }
+.article-body figure.article-figure figcaption { font-size: 0.9rem; color: #5f5a52; margin-top: 0.45rem; }
+@media (min-width: 1100px) { .article-body figure.article-figure { width: min(1150px, 88vw); position: relative; left: 50%; transform: translateX(-50%); } }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="/" class="logo">Gary Stow</a>
+  <script src="/assets/nav.js?v=553f5e5d"></script>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <nav id="site-nav" aria-label="Main">
+    <a href="/work/">Work</a>
+    <a href="/village/" class="nav-sub">The Village</a>
+    <a href="/agents/" class="nav-sub">AI teams and agents</a>
+    <a href="/lab/" class="nav-sub">Trading Research Lab</a>
+    <a href="/articles/">Articles</a>
+    <a href="/news/" class="nav-sub">News roundup</a>
+    <a href="/guides/" class="active">Guides</a>
+    <a href="/consulting/">Consulting</a>
+    <a href="/training/" class="nav-sub">Training</a>
+    <a href="/speaking/">Speaking</a>
+    <a href="/#about">About</a>
+    <a href="/contact/">Contact</a>
+    <a href="/guides/how-to-use-ai-to-find-jobs-that-fit-you/" class="nav-cta">Free AI Job Finder &#8594;</a>
+  </nav>
+</header>
+
+<div class="page-hero">
+  <a href="/guides/" class="article-back">← All guides</a>
+  <div class="hero-label">Guide</div>
+  <h1>How to Build a Family App With AI (No Coding Needed)</h1>
+  <div class="article-meta">Guide · Last reviewed December 2026 · Gary Stow, performance marketing and AI</div>
+  <p class="article-disclosure" style="font-size:0.85rem;color:var(--muted);margin-top:0.6rem;font-style:italic">Written by Gary Stow with help from AI tools. Every fact is checked and every article is approved by Gary before it goes live.</p>
+</div>
+
+<section>
+  <img src="/guides/how-to-build-a-family-app-with-ai-no-coding-needed/how-to-build-a-family-app-with-ai-no-coding-needed.webp" width="1200" height="686" fetchpriority="high" decoding="async" alt="How to Build a Family App With AI (No Coding Needed)" class="article-hero-img">
+  <div class="article-body">
+
+    <p>A couple of nights before Christmas I was sat waiting for my 3 year old to fall asleep, and if you've got kids you'll know that can take a while. I was thinking about a Reddit post I'd seen where a guy had built a little Raspberry Pi that watches his house network and runs off its own solar power. If the internet goes down it turns into a local Wi-Fi hotspot, full of films, TV shows and the whole of Wikipedia, to help keep his family sane. The UK government had been running its <a href="https://www.gov.uk/government/news/households-encouraged-to-take-small-simple-steps-to-stay-prepared-in-an-emergency" target="_blank" rel="noopener">Be Ready campaign</a> as well, asking households to get prepared for things like losing power, phones or the internet, so it was already on my mind.</p>
+
+    <p>I have two young daughters. If anything ever did happen I'd want to keep their spirits up, and that means having things ready for them to watch and listen to that don't rely on the internet. I also wanted all of our family photos in one place for when family come round, and if I'm being honest I just thought it would be a really cool thing to build and show off.</p>
+
+    <p>So I built it, and it's called Stow House. It's an app that lives on my own PC and only opens on our home Wi-Fi, and it has our films, music, comics, photos and an offline copy of Wikipedia in it. I can't write code, so Claude wrote all of it, and below is how we did it, what I installed and what I typed so you can have a go at your own. Some of the prompts are mine with the typos taken out, and the ones I tell you to copy are tidier versions that cover the things we learned along the way.</p>
+
+    <h3>Who this guide is for</h3>
+
+    <p>This is for anyone with a computer at home and a load of films, music or photos sat on it that nobody ever looks at. You don't need to know how to code, because I don't. You do need a bit of patience and to be happy saying "no, not like that" a few times.</p>
+
+    <p>By the end you'll have a private web page running on your own computer that your family can open from their phones like an app. Mine is on a Windows PC, so that's what I'll describe. Start with one thing, like films, and add the rest later.</p>
+
+    <h3>What you'll need</h3>
+
+    <ul>
+      <li><strong>A Windows PC that can stay on.</strong> The app lives there, so when the PC is off the app is off.</li>
+      <li><strong>The Claude desktop app.</strong> This is what did the building. I pay for a Claude subscription, so that part isn't free.</li>
+      <li><strong>Python.</strong> It's free from <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org</a>, and it's what runs the app on your PC.</li>
+      <li><strong>Kiwix.</strong> It's a free reader for offline copies of websites, and you only need it if you want Wikipedia. Get it from <a href="https://kiwix.org" target="_blank" rel="noopener">kiwix.org</a>.</li>
+      <li><strong>Space on a drive.</strong> The full English Wikipedia with pictures is 119GB on its own. The children's encyclopedia is only about 0.1GB, so there are much smaller places to start.</li>
+    </ul>
+
+    <h3>How I work on this from anywhere in the house</h3>
+
+    <p>I'm going off on a bit of a tangent here, but it matters, because a lot of this got built while I wasn't sat at my computer. My PC is upstairs and my family are usually downstairs, and I want to be with them, so I do some of the work on the computer and some of it on my phone. I leave the PC on with the Claude desktop app open, and I carry on the same conversation from the Claude app on my phone.</p>
+
+    <p>Claude can only get to the folders on my PC that I've said yes to. Within those it can read files, write the app and test bits of it while I'm downstairs. Anything that needs a command running on the PC itself waits until I next go upstairs, then I paste it in, and paste back whatever the screen says.</p>
+
+    <p>To set that up, install the Claude desktop app on your PC, sign in, and add the folder you want to work in from the message box. Sign in to the Claude app on your phone with the same account and open the same chat. The desktop app has to stay open and the PC has to stay awake, because <a href="https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude" target="_blank" rel="noopener">that's how Claude reaches your files</a>.</p>
+
+    <h3>Step 1. Tell the AI what you want in your own words</h3>
+
+    <p>I didn't write a clever prompt. I told Claude about the Reddit post, the bottles of water in the garage and the loads of food in the cupboards, more or less as it came into my head. Then I asked it this.</p>
+
+    <pre class="code-block"><code>Do you think we can be better or do something with my tech? Is it overkill, what are the chances?</code></pre>
+
+    <p>It's a bit of a ramble, but it gave Claude the reason behind it as well as the request. I'd leave the rambling in, because the why is the useful part. If you'd rather have something tidier to copy, use this one and fill in the brackets.</p>
+
+    <pre class="code-block"><code>I want to build a private app for my family that runs on my own Windows PC and opens on our phones and tablets over our home Wi-Fi.
+
+Why I want it: [for example, films and music for the kids if the internet goes down]
+What I already have: [films in this folder, music in that folder, about this much free space]
+Who will use it: [ages, and who should not see what]
+
+I can't write code. Before you build anything, ask me what you need to know, tell me what is realistic, and give me the smallest first version I could try today.</code></pre>
+
+    <h3>Step 2. Decide what you don't want</h3>
+
+    <p>Claude's first idea was <a href="https://jellyfin.org" target="_blank" rel="noopener">Jellyfin</a>, which is a free media server that a lot of this would have come ready made with, and it even wrote me a script to install it. I hadn't run it, because by then I was downstairs on my phone and that was a job for when I was back at the PC. Reading it through I wasn't keen, because it was another bit of someone else's software and I wanted something that was ours. So this is what I sent back.</p>
+
+    <pre class="code-block"><code>I'm not sure I'm a fan of the Jellyfin idea. That's another third-party external software. I'm looking for something that is just in the closed network in the house. I don't want separate apps, I want it all controlled and run from one, which my wife and I can control directly.</code></pre>
+
+    <p>That message decided which way we went. If you just want films on your telly then Jellyfin is probably the quicker route, and there's nothing wrong with taking it. I wanted one place for everything that looked and worked how we wanted it to, so we built our own.</p>
+
+    <h3>Step 3. Build the smallest version that works</h3>
+
+    <p>What Claude built is a small web server written in Python. All that means is my PC hands out web pages, a bit like a website that only exists inside our house. The first version was just a list of films you could tap and play. Here's one you can copy that asks for the same thing.</p>
+
+    <pre class="code-block"><code>Build the first version with films only. Use Python with nothing extra to install if you can. It must only answer devices on my home Wi-Fi and refuse everything else. Films must let me skip forward on an iPhone and iPad. Don't change, move or delete any of my original files. Make it start with Windows, and give me one command to start it and one to restart it.</code></pre>
+
+    <p>The skipping forward part sounds fussy, but iPads won't play a film properly from a home server without it. Some of my older videos were in a format the iPad didn't like either, so Claude made new copies of 21 of them and left the originals alone. Ask for both of those at the start.</p>
+
+    <p><strong>What you should see.</strong> Claude gives you an address made of numbers, something like <code>http://192.168.x.x:8000</code>. Open that on your phone while it's on your home Wi-Fi and your list of films should be there. Play one and skip forward to make sure that works too.</p>
+
+    <h3>Step 4. Put it on your phone like an app</h3>
+
+    <p>You don't need the App Store for this. On an iPhone or iPad, open the address in Safari, tap <strong>Share</strong>, then tap <strong>Add to Home Screen</strong>. You get an icon next to all your other apps, and Claude made a proper Stow House one for ours.</p>
+
+    <p>Your router can change your PC's address without telling you, and then the icon stops working. The fix is to reserve a fixed address for the PC in your router's settings, and Claude can talk you through it if you tell it which router you have. When I did ours it knocked the PC offline, on Christmas Eve of all days, and it came back once I'd unplugged the network cable and plugged it back in. Pick a time when nobody is in the middle of a film.</p>
+
+    <p><strong>What you should see.</strong> The app opens from its own icon on your phone. Turn your Wi-Fi off and try it again, and this time it should refuse to load. That's what you want, because it means nobody outside your house can open it.</p>
+
+    <h3>Step 5. Be blunt about how it looks</h3>
+
+    <p>The first version worked, but it was ugly. I told Claude exactly that. My wife is going to be using it too, so I also asked for something that would make sense to her without me stood there explaining it.</p>
+
+    <pre class="code-block"><code>It's very ugly and not well set out. What I'm looking for is something happy, smiley, fun when you first come to the page, that welcomes you and then gives you the options. Explain how things work in a way my wife can understand fully. There also doesn't appear to be a full screen option when playing a film.</code></pre>
+
+    <p>What came back was a cartoon house with a great big smiling face on it. It was better, I'll give it that, but it was a bit too Peppa Pig for me. So I went again.</p>
+
+    <pre class="code-block"><code>I like the improvement, however it's still very kid focussed, looking like Peppa Pig. I was after something looking really advanced and cool, a little bit more futuristic, with AI light particles moving rather than just a child's face house.</code></pre>
+
+    <figure class="article-figure"><a class="figure-zoom" href="stow-house-three-versions.webp" target="_blank" rel="noopener"><img src="stow-house-three-versions.webp" alt="Three versions of the Stow House home screen side by side. The first is a plain list of films, the second has a cartoon smiling house, and the third has a glowing green house made of points of light" loading="lazy" decoding="async"></a><figcaption>Tap or click the picture to see it full size.</figcaption></figure>
+
+    <p>Now it opens with thousands of little points of light that gather together into a slowly turning house. All three of those versions happened in one day, and I got there by telling it what I didn't like and what it reminded me of, which is something anyone can do. I've blanked out the numbers in the picture and used the names of free films, but the designs are the real ones.</p>
+
+    <h3>Step 6. Add Wikipedia for when the internet is off</h3>
+
+    <p>This is the part that came straight from that Reddit post. Kiwix gives you whole websites as one big file, called a ZIM file, and a small program that turns the file back into pages you can search. I left the PC downloading while we slept.</p>
+
+    <ol>
+      <li>Download <strong>kiwix-tools</strong> for Windows from the Kiwix site and unzip it into its own folder.</li>
+      <li>Pick your files from the <a href="https://library.kiwix.org" target="_blank" rel="noopener">Kiwix library</a>. I took the full English Wikipedia, a medical version, the NHS medicines guide and a children's encyclopedia called Vikidia.</li>
+      <li>Open PowerShell in the Kiwix folder and run the command below, with your own file name in it.</li>
+      <li>Open <code>http://localhost:8080</code> on the PC and search for something.</li>
+    </ol>
+
+    <pre class="code-block"><code>.\kiwix-serve.exe --address=127.0.0.1 --port=8080 "D:\Wiki\your-file.zim"</code></pre>
+
+    <p>The address in that command keeps Kiwix on the PC only, so nobody can open it directly from another device. I then asked Claude to show it inside Stow House, with the children's encyclopedia on the girls' side and the full Wikipedia on ours. Start with the children's one, because it's tiny and you'll know in minutes if it works.</p>
+
+    <p><strong>What you should see.</strong> The Kiwix page opens on your PC with a search box and your encyclopedia listed. Once Claude has joined it up, the same pages open inside your own app on your phone.</p>
+
+    <h3>Step 7. Sort out who can see what</h3>
+
+    <p>Our app has two sides, one for the girls and one for the grown-ups, and the grown-ups' side has a PIN. Films and comics stay hidden from the girls until I switch them on. Ask for that check to happen on the PC and not just on the page, because hiding a button doesn't stop anyone getting to what's behind it.</p>
+
+    <p>Photos were the big job. Mine go back years and were spread over my phone, OneDrive, Google Photos and an old external drive, and I only wanted the ones that are relevant to my family. I'd asked for nothing to show in the app until I'd said yes to it, and then I saw how many there were. I'd have still been approving photos next Christmas, so I said so.</p>
+
+    <pre class="code-block"><code>Approving every photo for every month, for as many as we have, is going to take time. There are loads of duplicates, and selfies that all look very similar.</code></pre>
+
+    <p>Now the PC groups the faces it finds, I mark who is family on one page, and I can approve a whole year at a time. For music I went the other way and had everything switched on, with the option to turn something off later, because I didn't feel I needed to approve thousands of songs. It's worth deciding which way round you want each thing before you start.</p>
+
+    <h3>The same idea for household bills</h3>
+
+    <p>Stow House was actually the second app. The first one is called Stow Money, and it came about because Claude 5.6 had just launched with some extra usage and I didn't feel I was using AI to the best of its ability. After a bit of back and forth about what I could build, I realised my wife and I could do with a better way to manage the bills.</p>
+
+    <p>The hard bit was keeping it private but still up to date. What I settled on is that I upload screenshots and statements, it reads them, and I check what it's read before anything is saved. That check matters, because the first batch saved some of the balances and missed others, and now it warns me when it isn't sure.</p>
+
+    <figure class="article-figure"><a class="figure-zoom" href="stow-money-home-screen.webp" target="_blank" rel="noopener"><img src="stow-money-home-screen.webp" alt="Two parts of the Stow Money home screen with every number blanked out. One shows the money left until payday and the bills still to go out, the other is a chart of money in and out by month" loading="lazy" decoding="async"></a><figcaption>Tap or click the picture to see it full size.</figcaption></figure>
+
+    <p>I've blanked out the numbers in that picture and the bars are made up, but the layout is the real one. If you want to build one, you can copy the prompt below. Never give an AI your banking passwords. Crop out account numbers before you upload anything too, because it doesn't need them to add up your bills.</p>
+
+    <pre class="code-block"><code>Build me a private page that runs on my own PC for tracking our household bills. I'll upload screenshots or statements. Read them, show me what you found, and save nothing until I've checked it. Tell me when you're not sure which account something belongs to. Show me this month first, with what has been paid, what is still to go out and what is left. Before you build it, tell me where the pictures go, who can see them and when they are deleted.</code></pre>
+
+    <p>Mine only showed November on the front screen when we were already in December, which is why "this month first" is in there. I'd also keep the money app completely separate from the family one. The kids can't stumble on something that isn't there.</p>
+
+    <h3>If it goes wrong</h3>
+
+    <ul>
+      <li><strong>It works on the PC but not on your phone.</strong> Check the phone is on your home Wi-Fi and not mobile data. If it is, ask Claude about Windows Firewall, and only allow the app on private networks.</li>
+      <li><strong>It worked yesterday and today it doesn't.</strong> The PC is asleep, or its address has changed. Go back to step 4 and reserve the address.</li>
+      <li><strong>A film won't play on the iPad.</strong> It's probably an older format. Ask Claude for an iPad-friendly copy and to keep the original.</li>
+      <li><strong>A new app breaks an old one.</strong> Give each app its own port, which is the number at the end of the address. My money app once took over the address my <a href="https://garystow.co.uk/village/">AI village</a> was using, so the village looked broken on my phone when it was running perfectly well.</li>
+      <li><strong>Somebody suggests opening a port on your router.</strong> Don't. That puts the app on the internet, and the whole point is that it stays in the house.</li>
+    </ul>
+
+    <h3>Stuck? Copy this prompt into an AI assistant</h3>
+
+    <pre class="code-block"><code>I'm building a private family app that runs on my Windows PC and opens on our phones over our home Wi-Fi. I can't write code.
+
+What I was trying to do: [the step]
+What I expected to see: [what should have happened]
+What I saw instead: [paste the exact message, or describe the screen]
+What I changed last: [anything new since it last worked]
+
+Tell me the most likely cause in plain English. Give me one thing to check at a time, with the exact command or button, and wait for my answer before the next one. Don't open anything to the internet, and don't delete any of my files.</code></pre>
+
+    <h3>Where ours is up to</h3>
+
+    <p>It's on my phone, my wife's phone and one of the iPads, and I still haven't done the proper test, which is to unplug the broadband and see what actually plays. In all honesty my wife hasn't dug into it much yet. She thinks it's cool, but it's been Christmas and it's been manic, and I still need to set the money one up on her phone.</p>
+
+    <p>I have ADHD and there's always a new idea or another version I want to try, so my advice is to get films working first and add the rest one bit at a time. If you're wondering how I trust an app when I can't read the code, I've written about <a href="https://garystow.co.uk/articles/coding-with-ai-as-a-non-developer-how-i-check-what-i-can-t/">how I check it</a>. And if you'd like to open your own dashboards when you're out of the house, that's a different set-up, and <a href="https://garystow.co.uk/articles/how-i-put-my-home-ai-dashboards-on-my-phone-privately/">I've explained that one here</a>.</p>
+
+    <h3>Sources</h3>
+
+    <ul>
+      <li><a href="https://www.gov.uk/government/news/households-encouraged-to-take-small-simple-steps-to-stay-prepared-in-an-emergency" target="_blank" rel="noopener">Be Ready campaign, GOV.UK</a></li>
+      <li><a href="https://kiwix-tools.readthedocs.io/en/latest/kiwix-serve.html" target="_blank" rel="noopener">Kiwix server instructions</a></li>
+      <li><a href="https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude" target="_blank" rel="noopener">Using Claude with files on your computer, Claude Help Centre</a></li>
+    </ul>
+
+  </div>
+</section>
+
+<section id="contact" class="contact-band">
+  <h2>Want to talk about How to Build a Family App With AI (No Coding Needed)?</h2>
+  <p>Get in touch if this is relevant to what you're working on.</p>
+  <div class="cta-row">
+    <a href="/contact/" class="btn btn-accent">Contact ↗</a>
+    <a href="/guides/" class="btn">More guides</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">Gary Stow · 2026 · Built with Python, Streamlit &amp; Claude</div>
+  <div class="footer-links">
+    <a href="/contact/">Contact</a>
+    <a href="/news/">News</a>
+    <a href="/village/">Village</a>
+    <a href="/lab/">Lab</a>
+    <a href="https://linkedin.com/in/garystow" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://github.com/GarySto" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="/privacy/">Privacy</a>
+  </div>
+</footer>
+
+</body>
+</html>
