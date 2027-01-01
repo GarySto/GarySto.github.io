@@ -3,23 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Microsoft Clarity AI Visibility: What It Shows (Real Data)</title>
-<meta name="description" content="What Microsoft Clarity&#x27;s AI Visibility dashboards measure, from bot activity to citations, with my own real numbers from a small, young website.">
+<title>Microsoft Clarity AI Visibility: How to Read the Report</title>
+<meta name="description" content="How to read Microsoft Clarity&#x27;s AI Visibility report step by step: what the bot request numbers mean, crawling vs citing, and what to do next, with my real data.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://garystow.co.uk/articles/understanding-microsoft-clarity-ai-visibility/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Microsoft Clarity AI Visibility: What It Shows (Real Data)">
-<meta property="og:description" content="What Microsoft Clarity&#x27;s AI Visibility dashboards measure, from bot activity to citations, with my own real numbers from a small, young website.">
+<meta property="og:title" content="Microsoft Clarity AI Visibility: How to Read the Report">
+<meta property="og:description" content="How to read Microsoft Clarity&#x27;s AI Visibility report step by step: what the bot request numbers mean, crawling vs citing, and what to do next, with my real data.">
 <meta property="og:url" content="https://garystow.co.uk/articles/understanding-microsoft-clarity-ai-visibility/">
 <meta property="og:image" content="https://garystow.co.uk/articles/understanding-microsoft-clarity-ai-visibility/understanding-microsoft-clarity-ai-visibility.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Microsoft Clarity AI Visibility: What It Shows (Real Data)",
+  "headline": "Microsoft Clarity AI Visibility: How to Read the Report",
   "author": {"@type": "Person", "name": "Gary Stow", "url": "https://garystow.co.uk/"},
   "datePublished": "2026-09-05",
-  "dateModified": "2026-11-06",
+  "dateModified": "2027-01-01",
   "url": "https://garystow.co.uk/articles/understanding-microsoft-clarity-ai-visibility/"
 }
 </script>
@@ -71,7 +71,7 @@
 <div class="page-hero">
   <a href="/articles/" class="article-back">← All articles</a>
   <div class="hero-label">Building in public</div>
-  <h1>Microsoft Clarity AI Visibility: What It Shows (Real Data)</h1>
+  <h1>Microsoft Clarity AI Visibility: How to Read the Report</h1>
   <div class="article-meta">5 September 2026 · Gary Stow, performance marketing and AI</div>
   <p class="article-disclosure" style="font-size:0.85rem;color:var(--muted);margin-top:0.6rem;font-style:italic">Written by Gary Stow with help from AI tools. Every fact is checked and every article is approved by Gary before it goes live.</p>
 </div>
@@ -80,7 +80,9 @@
   <img src="/articles/understanding-microsoft-clarity-ai-visibility/understanding-microsoft-clarity-ai-visibility.webp" width="1200" height="800" fetchpriority="high" decoding="async" alt="A desktop monitor on a wooden desk showing the Microsoft Clarity overview dashboard, including sessions, scroll depth and AI-generated answers that referenced the site" class="article-hero-img">
   <div class="article-body">
 
-    <p>In <a href="/articles/website-seo-and-llm-readiness/">my last piece on getting a site ready for AI search</a> I ended on a slightly deflating note, because the crawlers were visiting but nothing was citing the site back. The screenshots I took of my Microsoft Clarity dashboards on 5th November 2026 show where things stand now. They cover the last seven days on garystow.co.uk with Cloudflare connected as the provider, and they tell a story in two halves that I want to walk through properly, because it's a different lens on discovery to anything I've used before.</p>
+    <p><strong>The short answer:</strong> Clarity's AI Visibility report counts requests, not visitors. Every number in the AI Bot Activity view is a hit on your server, logged by your CDN, so a bot asking for robots.txt counts the same as a bot reading an article. Read it in this order: total requests, the likely human share, bots by operator, bots by purpose, then the most requested paths. If AI crawlers are showing up, your site can be found. Whether anything actually uses your content is a separate question, and that lives in the Citations reports.</p>
+
+    <p>I'm going to walk through it using my own screenshots from 5th November 2026. They cover the last seven days on garystow.co.uk with Cloudflare connected as the provider. It's a tiny, young site, so if your numbers look small too, you're in good company.</p>
 
     <p>Clarity has also changed a lot, it used to be known as a free heatmap and session recording tool, and it's now becoming an AI visibility tool that Microsoft is actively pushing, so it's worth knowing what the new reports do and don't tell you.</p>
 
@@ -90,19 +92,35 @@
 
     <p>My goal was simple and small, which was to get cited. If I could write something good enough for an AI answer to reference it, I'd be buzzing, and that hasn't happened yet. I didn't expect much going in, because I'm a tiny website, a drop in the ocean, and very few people know I exist.</p>
 
-    <h3>What the bot activity report shows</h3>
+    <h3>Where to find it, and what it needs</h3>
 
-    <p>The AI Bot Activity report comes from Microsoft's January 2026 update, and it works from server-side logs supplied by a connected CDN such as Cloudflare, Fastly or Amazon CloudFront, rather than from the Clarity tracking script. It shows how AI systems, search crawlers and agents reach a site, and it doesn't block anything. You'll find it under Dashboards, then AI Visibility, then AI Bot Activity.</p>
+    <p>The AI Bot Activity report comes from Microsoft's January 2026 update. You'll find it under Dashboards, then AI Visibility, then AI Bot Activity. It works from server-side logs supplied by a connected CDN such as Cloudflare, Fastly or Amazon CloudFront, rather than from the Clarity tracking script. That's the bit people miss. If you haven't connected a CDN, this report has nothing to read, however long the tracking code has been on your site. It also only reports, it doesn't block anything.</p>
 
-    <p>In my seven days there were 12.87k requests in total, and 77.73% of them (10.00k) were likely human. The other 2,866 requests, or 22.27% of everything, came from bots. By operator, Google made up 36.57% of bot requests (1,048), then python-requests at 13.12% (376), Ahrefs at 10.47% (300) and Microsoft at 6.52% (187). Further down were Golang at 5.30%, Apple at 4.05%, OpenAI at 3.38% (97) and Semrush at 3.28%.</p>
+    <h3>How to read the AI Bot Activity report, step by step</h3>
 
-    <p>The split by purpose is just as interesting. Search engine optimisation tools accounted for 42.92% of bot traffic and automation and tooling for 19.82%, while AI crawlers made up 14.79% (424 requests), AI search 8.62% (247) and search engine crawlers 4.54%. AI assistants came to 1.71% (49 requests). The single most requested path was robots.txt, and violations sat at 0%.</p>
+    <ol>
+      <li><strong>Start with total requests.</strong> Mine was 12.87k requests in seven days. Remember this is requests and not sessions, so it will look far bigger than the visitor numbers you see elsewhere in Clarity or GA4. Don't compare the two directly.</li>
+      <li><strong>Check the likely human share.</strong> 77.73% of my requests (10.00k) were likely human. The other 2,866, or 22.27% of everything, came from bots.</li>
+      <li><strong>Look at bots by operator.</strong> This tells you who is knocking. Google made up 36.57% of my bot requests (1,048), then python-requests at 13.12% (376), Ahrefs at 10.47% (300) and Microsoft at 6.52% (187). Further down were Golang at 5.30%, Apple at 4.05%, OpenAI at 3.38% (97) and Semrush at 3.28%. Names like python-requests and Golang are scripts and tools rather than AI companies, so don't read them as AI interest.</li>
+      <li><strong>Look at bots by purpose.</strong> This is the view that actually answers the AI question. On my site, search engine optimisation tools accounted for 42.92% of bot traffic and automation and tooling for 19.82%. AI crawlers made up 14.79% (424 requests), AI search 8.62% (247) and search engine crawlers 4.54%. AI assistants came to 1.71% (49 requests). So of nearly 2,900 bot requests, the properly AI ones were a minority.</li>
+      <li><strong>Check the most requested paths.</strong> My single most requested path was robots.txt. That makes sense, because it's the first file a well-behaved crawler asks for to see what it's allowed to read.</li>
+      <li><strong>Glance at violations.</strong> Mine sat at 0%. If that number ever moves off zero, it's the first thing I'd look into.</li>
+    </ol>
 
     <p>What I found eye-opening is how much bot activity there is on a site as small as mine. Being found by that many sources, even if they aren't reading or interacting with the content, raises questions I can't yet answer. I'd love to know what they do with the information and why they crawl me at all, and whether they're simply checking in case I come up with something good one day.</p>
 
     <h3>Crawling is not the same as citing</h3>
 
-    <p>The thing that confused me when I first opened the AI Visibility section was the difference between a crawl bot and a citation. A crawler requesting your pages tells you that you can be found, whereas a citation tells you that an AI system actually used your content in an answer. The plumbing from my last article, including the sitemap, robots.txt, structured data and llms.txt, is what earns the crawl, and getting cited is a separate and later step that depends on having something worth referencing.</p>
+    <p>The thing that confused me when I first opened the AI Visibility section was the difference between a crawl bot and a citation. A crawler requesting your pages tells you that you can be found, whereas a citation tells you that an AI system actually used your content in an answer. The plumbing from <a href="/articles/website-seo-and-llm-readiness/">my piece on getting a site ready for AI search</a>, including the sitemap, robots.txt, structured data and llms.txt, is what earns the crawl, and getting cited is a separate and later step that depends on having something worth referencing. When I last checked, nothing was citing my site back yet.</p>
+
+    <h3>What to do with the numbers</h3>
+
+    <ul>
+      <li><strong>AI crawlers and AI search bots are showing up.</strong> Good, your site can be found. Stop fiddling with the plumbing, move on to the Citations reports below and put your effort into content worth referencing.</li>
+      <li><strong>AI crawlers are missing or close to zero.</strong> Check your robots.txt isn't blocking them, check your sitemap is listed and up to date, and check the CDN connection is actually sending logs.</li>
+      <li><strong>Most of your bot traffic is SEO tools and automation.</strong> That's normal on a small site and it isn't a problem to fix. Just don't mistake it for AI interest.</li>
+      <li><strong>Whatever you see, check again in a month.</strong> Seven days on a small site is a snapshot, and the trend tells you far more than one week does.</li>
+    </ul>
 
     <h3>Grounding queries and query fan-out</h3>
 
@@ -146,7 +164,7 @@
 </section>
 
 <section id="contact" class="contact-band">
-  <h2>Want to talk about Microsoft Clarity AI Visibility: What It Shows (Real Data)?</h2>
+  <h2>Want to talk about Microsoft Clarity AI Visibility: How to Read the Report?</h2>
   <p>Get in touch if this is relevant to what you're working on.</p>
   <div class="cta-row">
     <a href="/contact/" class="btn btn-accent">Contact ↗</a>
