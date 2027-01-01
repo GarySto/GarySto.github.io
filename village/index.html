@@ -1178,6 +1178,7 @@ requestAnimationFrame(t => { last = t; frame(t); });
 })();
 </script>
 
+<script>/* 1 Jan 2027: on Gary's phone 'localhost' is the phone itself, so the buttons opened a blank page */document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="http://localhost:500"]');if(a&&!/^(localhost|127\.)/.test(location.hostname)){var u=new URL(a.href);a.href='https://'+location.hostname+(u.port==='5006'?':8443':':8444')+u.pathname+u.search+u.hash}},true);</script>
 <script src="/assets/nav.js?v=553f5e5d" defer></script>
 </body>
 </html>
